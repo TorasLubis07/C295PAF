@@ -1,0 +1,162 @@
+body{
+    user-select: none;
+    background-image: url(../img/bg222.png);
+    /* background-image: url(../img/6.Console_Left/9.Background_Console6.png); */
+}
+
+/* ----------------------------------C295------------------------------------ */
+#bottomGray {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 1920px;
+    height: 1080px;
+    background-image: url(../img/6.Console_Left/9.Background_Console6C.png);
+    background-repeat: no-repeat;
+}
+
+#Oxygen_Left {
+    position: absolute;
+    top: 416px;
+    left: 0px;
+    width: 370px;
+    height: 336px;
+    background-image: url(../img/6.Console_Left/1.Oxygen.png);
+    background-repeat: no-repeat;
+}
+
+#MicBoom_Left {
+    position: absolute;
+    top: 751px;
+    left: 0px;
+    width: 370px;
+    height: 102px;
+    background-image: url(../img/6.Console_Left/2.MicBoom.png);
+    background-repeat: no-repeat;
+}
+
+#Wiper_Left {
+    position: absolute;
+    top: 416px;
+    left: 370px;
+    width: 371px;
+    height: 437px;
+    background-image: url(../img/6.Console_Left/3.Wiper.png);
+    background-repeat: no-repeat;
+}
+
+#ComCTL_Left {
+    position: absolute;
+    top: 286px;
+    left: 741px;
+    width: 374px;
+    height: 219px;
+    background-image: url(../img/6.Console_Left/4.ComCTL.png);
+    background-repeat: no-repeat;
+}
+
+#VUHF_Left {
+    position: absolute;
+    top: 505px;
+    left: 741px;
+    width: 374px;
+    height: 349px;
+    background-image: url(../img/6.Console_Left/5.VUHF.png);
+    background-repeat: no-repeat;
+}
+
+#FDR_Left {
+    position: absolute;
+    top: 286px;
+    left: 1115px;
+    width: 369px;
+    height: 157px;
+    background-image: url(../img/6.Console_Left/6.FDR.png);
+    background-repeat: no-repeat;
+}
+
+#WhlSteer_Left {
+    position: absolute;
+    top: 443px;
+    left: 1115px;
+    width: 369px;
+    height: 410px;
+    background-image: url(../img/6.Console_Left/7.WhlSteer.png);
+    background-repeat: no-repeat;
+}
+
+#FootHeat_Left {
+    position: absolute;
+    top: 227px;
+    left: 1484px;
+    width: 434px;
+    height: 626px;
+    background-image: url(../img/6.Console_Left/8.FootHeat.png);
+    background-repeat: no-repeat;
+}
+
+
+
+/* ----------------------------------C295------------------------------------ */
+
+
+/* 
+#LogoAurora {
+    position: absolute;
+    top: 124px;
+    left: 728px;
+    width: 476px;
+    height: 268px;
+    background-image: url(../img/137.LogoSimulator2.png);
+    background-repeat: no-repeat;
+}
+
+#LHMisc {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 692px;
+    height: 488px;
+    background-image: url(../img/1.CB_Panel/4.L_Misc.png);
+    background-repeat: no-repeat; 
+}
+
+#RHMisc {
+    position: absolute;
+    top: 0px;
+    left: 1228px;
+    width: 692px;
+    height: 488px;
+    background-image: url(../img/1.CB_Panel/5.R_Misc.png);
+    background-repeat: no-repeat; 
+}
+
+#Systems1 {
+    position: absolute;
+    top: 488px;
+    left: 0px;
+    width: 449px;
+    height: 592px;
+    background-image: url(../img/1.CB_Panel/1.Systems1.png);
+    background-repeat: no-repeat;
+}
+
+#Avionics1_2 {
+    position: absolute;
+    top: 488px;
+    left: 449px;
+    width: 1022px;
+    height: 592px;
+    background-image: url(../img/1.CB_Panel/2.Avionics1&2.png);
+    background-repeat: no-repeat;
+}
+
+#Systems2{
+    position: absolute;
+    top: 488px;
+    left: 1471px;
+    width: 449px;
+    height: 592px;
+    background-image: url(../img/1.CB_Panel/3.Systems2.png);
+    background-repeat: no-repeat;
+} */

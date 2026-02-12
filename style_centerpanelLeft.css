@@ -1,0 +1,728 @@
+/* #bodyBg{
+
+    position: absolute;
+
+    top: 0px;
+    left: 0px;
+    width:  1920px;
+    height: 1080px;
+
+    background-image: url(../img/25.CenterPanel_2.png);
+    background-repeat: no-repeat;
+} */
+#bodyBg{
+
+    position: absolute;
+
+    top: 0px;
+    left: 0px;
+    width:  1920px;
+    height: 1080px;
+
+    background-image: url(../img/3.CM-1_Instrument_Panel/3.\ CM-1\ Instrument\ Panel\ Left\ -\ PAF.png);
+    background-repeat: no-repeat;
+}
+
+
+
+#Taws {
+    position: absolute;
+    top: 580px;
+    left: 243px;
+    width: 268px;
+    height: 80px;
+    background-image: url(../img/25.Taws.png);
+    background-repeat: no-repeat;
+}
+
+#Aoa {
+    position: absolute;
+    top: 676px;
+    left: 253px;
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/26.AOA2.png);
+    background-repeat: no-repeat;
+}
+#Aoa #jarumAoa{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/79.JarumAOA2.png);
+    background-repeat: no-repeat;
+}
+
+#Ahs {
+    position: absolute;
+    top: 894px;
+    left: 257px;
+    width: 220px;
+    height: 80px;
+    background-image: url(../img/27.AHS.png);
+    background-repeat: no-repeat;
+}
+
+#Timer {
+    position: absolute;
+    top: 165px;
+    left: 723px;
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/29.Timer2.png);
+    background-repeat: no-repeat;
+}
+
+#Timer #jarumJam{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/80.JarumJam2.png);
+    background-repeat: no-repeat;
+}
+
+#Timer #jarumMenit{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/81.JarumMenit2.png);
+    background-repeat: no-repeat;
+}
+
+#Timer #jarumPanjang{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/82.JarumPanjang2.png);
+    background-repeat: no-repeat;
+}
+
+#Timer #jarumPendek{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/83.JarumPendek2.png);
+    background-repeat: no-repeat;
+}
+
+#PFD {
+    position: absolute;
+    
+    top: 470px;
+    left: 633px;
+    width: 569px;
+    height: 597px;
+   
+    background-image: url(../img/31.ND3.png);
+    background-repeat: no-repeat;
+
+    font-size: 12px;
+}
+
+#PFD #PFDdisplayPreFlight{
+    position: absolute;
+    top: 42px;
+    left: 42px;
+    width: 483px;
+    height: 482px;
+}
+
+
+#PFD #PFDdisplayPreFlight.mode00-1 {
+    background-image: url(../img/144.ISAW145-PFD1_bg.png);
+    background-repeat: no-repeat;
+}
+#PFD #PFDdisplayPreFlight.mode00-2 {
+    background-image: url(../img/144.ISAW145-PFD2_bg.png);
+    background-repeat: no-repeat;
+}
+#PFD #PFDdisplayPreFlight.mode00-3 {
+    background-image: url(../img/144.ISAW145-PFD3_bg.png);
+    background-repeat: no-repeat;
+}
+
+
+
+#PFD #PFDdisplayPreFlight.mode01 {
+    background-image: url(../img/133.ISAW36-PFD1.png);
+    background-repeat: no-repeat;
+}
+#PFD #PFDdisplayPreFlight.mode02 {
+    background-image: url(../img/131.PFD-TAWSPre-Flight.png);
+    background-repeat: no-repeat;
+}
+
+#PFD #PFDdisplayPreFlight.mode00-1 #pfdHdg::after,
+#PFD #PFDdisplayPreFlight.mode00-2 #pfdHdg::after{
+    content: "HDG";
+}
+#PFD #PFDdisplayPreFlight.mode00-3 #pfdHdg::after{
+    content: "017";
+}
+
+#PFD #PFDdisplayPreFlight #pfdHdg{
+    position: absolute;
+    top: 244px;
+    left: 213px;
+    font-size: 12px;
+    width: 54px;
+    
+    text-align: center;
+    display: none;
+}
+
+#PFD #PFDdisplayPreFlight #pfdTerr{
+    position: absolute;
+    width: 100px;
+    text-align: right;
+    top: 244px;
+    right: 92px;
+    color: #ffff00;
+    display: none;
+}
+#PFD #PFDdisplayPreFlight #pfdTcas{
+    position: absolute;
+    width: 254px;
+    text-align: right;
+    top: 274px;
+    right: 92px;
+    display: none;
+    color: #ffff00;
+}
+
+#PFD #PFDdisplayPreFlight #pfdVor1green{
+    position: absolute;
+
+    width: 45px;
+    top: 410px;
+    height: 100px;
+    left: 70px;
+    background-color: darkkhaki;
+    background: url(../img/147.ISAW147-SimbolBulat.png) no-repeat 20px 25px;
+    color: #00ff00;
+    outline-color: #00ff00 ;
+    display: none;
+}
+
+#PFD #PFDdisplayPreFlight #pfdVor1blue{
+    position: absolute;
+    width: 100px;
+    top: 380px;
+    left: 7px;
+    color:#00ccff;
+    outline-color:#00ccff;
+    letter-spacing: 1px;
+    display: none;
+}
+
+#PFD #PFDdisplayPreFlight #pfdVor2red{
+    position: absolute;
+
+    width: 45px;
+    top: 410px;
+    height: 100px;
+    left: 115px;
+    background-color: darkkhaki;
+    background: url(../img/147.ISAW147-SimbolKotak.png) no-repeat 20px 25px;
+    color: #ed1b23;
+    outline-color : #ed1b23;
+    display: none;
+}
+
+#PFD #PFDdisplayPreFlight #pfdVor2white{
+    position: absolute;
+    width: 100px;
+    top: 380px;
+    right: 92px;
+    color:#fff;
+    outline-color  :#fff;
+    letter-spacing: 1px;
+    text-align: right;
+    display: none;
+}
+
+
+#PFD #PFDdisplayPreFlight.mode00-1 #pfdHdg,
+#PFD #PFDdisplayPreFlight.mode00-2 #pfdHdg{
+    color: #ed1b23;
+}
+#PFD #PFDdisplayPreFlight.mode00-3 #pfdTcas,
+#PFD #PFDdisplayPreFlight.mode00-3 #pfdHdg{
+    color: #ffff00;
+}
+
+#PFD #PFDdisplayPreFlight.mode00-1 #pfdHdg,
+#PFD #PFDdisplayPreFlight.mode00-1 #pfdTerr,
+#PFD #PFDdisplayPreFlight.mode00-1 #pfdVor1green,
+#PFD #PFDdisplayPreFlight.mode00-1 #pfdVor1blue,
+#PFD #PFDdisplayPreFlight.mode00-1 #pfdVor2red,
+#PFD #PFDdisplayPreFlight.mode00-1 #pfdVor2white,
+#PFD #PFDdisplayPreFlight.mode00-1 #pfdVtgV2VrV1,
+#PFD #PFDdisplayPreFlight.mode00-1 #pfdBaro,
+#PFD #PFDdisplayPreFlight.mode00-2 #pfdHdg,
+#PFD #PFDdisplayPreFlight.mode00-2 #pfdTerr,
+#PFD #PFDdisplayPreFlight.mode00-2 #pfdVor1green,
+#PFD #PFDdisplayPreFlight.mode00-2 #pfdVor1blue,
+#PFD #PFDdisplayPreFlight.mode00-2 #pfdVor2red,
+#PFD #PFDdisplayPreFlight.mode00-2 #pfdVor2white,
+
+#PFD #PFDdisplayPreFlight.mode00-2 #pfdVtgV2VrV1,
+#PFD #PFDdisplayPreFlight.mode00-2 #pfdBaro,
+
+#PFD #PFDdisplayPreFlight.mode00-3 #pfdHdg,
+#PFD #PFDdisplayPreFlight.mode00-3 #pfdTerr,
+#PFD #PFDdisplayPreFlight.mode00-3 #pfdTcas,
+#PFD #PFDdisplayPreFlight.mode00-3 #pfdVor1green,
+#PFD #PFDdisplayPreFlight.mode00-3 #pfdVor1blue,
+#PFD #PFDdisplayPreFlight.mode00-3 #pfdVor2red,
+#PFD #PFDdisplayPreFlight.mode00-3 #pfdVor2white,
+
+#PFD #PFDdisplayPreFlight.mode00-3 #pfdVtgV2VrV1,
+#PFD #PFDdisplayPreFlight.mode00-3 #pfdBaro{
+    display: block;
+}
+
+
+
+/* ------------------------------------------------------------------------------------------------ */
+
+#PFD #pfdBaro{
+    position: absolute;
+
+    /*border: 1px solid #fff;*/
+    padding :2px;
+    color: #00ccff;
+
+    left: 403px;
+
+    top: 334px;
+    width: 63px;
+
+    display: none;
+}
+#PFD #pfdBaro.select{
+   outline-color: #00ccff;
+   animation: kfBlink 1.5s steps(1) infinite;
+   background-color: #373435 !important;
+   z-index: 999999999999;
+}
+#PFD #pfdBaro span{
+    color: #fff;
+}
+
+
+#PFD #PFDdisplayPreFlight #pfdVtgV2VrV1{
+
+    position: absolute;
+
+    /*: 1px solid #ed1b23;*/
+
+    top :300px;
+    left: 10px;
+
+
+    width: 63px;
+    height: 55px;
+
+
+    background-color: #373435;
+
+    color: #00ccff;
+
+    display: none;
+}
+
+#PFD #PFDdisplayPreFlight #pfdVtgV2VrV1-setting span,
+#PFD #PFDdisplayPreFlight #pfdVtgV2VrV1 span{
+    position: absolute;
+    right: 0px;
+}
+
+
+#PFD #PFDdisplayPreFlight #pfdVtgV2VrV1-setting{
+    position: absolute;
+
+    /*: 1px solid #ed1b23;*/
+
+    top :360px;
+    left: 10px;
+
+    width: 63px;
+    height: 16px;
+
+    background-color: #373435;
+    color: #00ccff;
+}
+
+/*
+#221f20
+*/
+
+/* ----------------------------------------------------------------------------------------------- */
+
+#ND {
+    position: absolute;
+    top: 470px;
+    left: 1214px;
+    width: 569px;
+    height: 597px;
+    
+    background-image: url(../img/31.ND3.png);
+    background-repeat: no-repeat;
+
+    font-size: 11px;
+}
+#ND #displayPreFlight {
+    position: absolute;
+    top: 42px;
+    left: 42px;
+    width: 483px;
+    height: 482px;
+}
+#ND #displayPreFlight {
+    position: absolute;
+    top: 42px;
+    left: 42px;
+    width: 483px;
+    height: 482px;
+}
+#ND #displayPreFlight.mode00-1{
+    background-image: url(../img/144.ISAW145-ND1_bg.png);
+    background-repeat: no-repeat;
+}
+#ND #displayPreFlight.mode00-2{
+    background-image: url(../img/144.ISAW145-ND2_bg.png);
+    background-repeat: no-repeat;
+}
+#ND #displayPreFlight.mode00-3{
+    background-image: url(../img/144.ISAW145-ND3_bg.png);
+    background-repeat: no-repeat;
+}
+
+#ND #displayPreFlight.mode01{
+    background-image: url(../img/133.ISAW36-ND.png);
+    background-repeat: no-repeat;
+}
+#ND #displayPreFlight.mode02{
+    background-image: url(../img/130.TAWSPre-Flight.png);
+    background-repeat: no-repeat;
+}
+
+#ND #displayPreFlight.mode00-1 #ndHdg::after,
+#ND #displayPreFlight.mode00-2 #ndHdg::after{
+    content: "HDG";
+}
+#ND #displayPreFlight.mode00-3 #ndHdg::after{
+    content: "017";
+}
+#ND #displayPreFlight.mode00-1 #ndHdg,
+#ND #displayPreFlight.mode00-2 #ndHdg{
+    color: #ed1b23;
+}
+#ND #displayPreFlight.mode00-3 #ndTcas,
+#ND #displayPreFlight.mode00-3 #ndHdg{
+    color: #ffff00;
+}
+#ND #displayPreFlight.mode00-1 #ndHdg,
+#ND #displayPreFlight.mode00-1 #ndTerr,
+#ND #displayPreFlight.mode00-1 #ndVor1green,
+#ND #displayPreFlight.mode00-1 #ndVor1blue,
+#ND #displayPreFlight.mode00-1 #ndVor2red,
+#ND #displayPreFlight.mode00-1 #ndVor2white,
+#ND #displayPreFlight.mode00-2 #ndHdg,
+#ND #displayPreFlight.mode00-2 #ndTerr,
+#ND #displayPreFlight.mode00-2 #ndVor1green,
+#ND #displayPreFlight.mode00-2 #ndVor1blue,
+#ND #displayPreFlight.mode00-2 #ndVor2red,
+#ND #displayPreFlight.mode00-2 #ndVor2white,
+#ND #displayPreFlight.mode00-3 #ndHdg,
+#ND #displayPreFlight.mode00-3 #ndTerr,
+#ND #displayPreFlight.mode00-3 #ndTcas,
+#ND #displayPreFlight.mode00-3 #ndVor1green,
+#ND #displayPreFlight.mode00-3 #ndVor1blue,
+#ND #displayPreFlight.mode00-3 #ndVor2red,
+#ND #displayPreFlight.mode00-3 #ndVor2white{
+    display: block;
+}
+#ND #displayPreFlight #ndHdg{
+    position: absolute;
+    top: 154px;
+    left: 214px;
+    font-size: 12px;
+    width: 54px;
+    text-align: center;
+    display: none;
+}
+#ND #displayPreFlight #ndTerr{
+    position: absolute;
+    width: 100px;
+    text-align: right;
+    top: 110px;
+    right: 7px;
+    color: #ffff00;
+    display: none;
+}
+#ND #displayPreFlight #ndTcas{
+    position: absolute;
+    width: 100px;
+    text-align: right;
+    top: 150px;
+    right: 7px;
+    display: none;
+    color: #ffff00;
+}
+
+#ND #displayPreFlight #ndVor1green{
+    position: absolute;
+    width: 100px;
+    height: 50px;
+    top: 300px;
+    left: 7px;
+    color : #00ff00;
+    outline-color : #00ff00;
+    letter-spacing: 1px;
+    /*background: url(../img/147.ISAW147-SimbolBulat.png) no-repeat 20px 25px;*/
+
+    
+    background-image:url(../img/147.ISAW147-SimbolBulat.png);
+    background-position: 20px 25px;
+    background-repeat: no-repeat;
+    
+
+    display: none;
+    padding: 2px;
+}
+/*
+#ND #displayPreFlight #ndVor1green #ndVor1greenTxt1,
+#ND #displayPreFlight #ndVor1green #ndVor1greenTxt3{
+    color: #00ff00;
+}
+*/
+#ND #displayPreFlight #ndVor1green #ndVor1greenTxt2,
+#ND #displayPreFlight #ndVor1green #ndVor1greenTxt3,
+#ND #displayPreFlight #ndVor1green #ndVor1greenTxt4{
+    text-align: right;
+}
+#ND #displayPreFlight #ndVor1green #ndVor1greenTxt2,
+#ND #displayPreFlight #ndVor1green #ndVor1greenTxt4{
+    color: #ed1b23;
+}
+#ND #displayPreFlight #ndVor1blue{
+    position: absolute;
+    width: 100px;
+    top: 380px;
+    left: 7px;
+    color:#00ccff;
+    outline-color : #00ccff;
+    letter-spacing: 1px;
+    display: none;
+}
+#ND #displayPreFlight #ndVor2red{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    top: 300px;
+    right: 7px;
+    color:#ed1b23;
+    outline-color : #ed1b23;
+    letter-spacing: 1px;
+    display: none;
+    background: url(../img/147.ISAW147-SimbolKotak.png)  no-repeat 70px 25px;
+}
+#ND #displayPreFlight #ndVor2red #ndVor2redTxt1{
+    text-align: right;
+}
+#ND #displayPreFlight #ndVor2white{
+    position: absolute;
+    width: 100px;
+    top: 380px;
+    right: 7px;
+    color:#fff;
+    outline-color : #fff;
+    letter-spacing: 1px;
+    text-align: right;
+    display: none;
+}
+
+
+#ND #displayPreFlight #menuND {
+    position: absolute;
+
+    left: 10px;
+    top: 10px;
+
+    width: 210px;
+
+    /*border: 1px solid #00ff00;*/
+
+    height: 200px;
+
+    color: #fff;
+}
+#ND #displayPreFlight #menuND .menuItem{
+    padding: 5px;
+    border: 1px solid #00ff00;
+    width: 100%;
+    background-color: #373435;
+}
+
+#ND #displayPreFlight #menuND .sub{
+    border-top: none;
+}
+
+#ND #displayPreFlight #menuND .select{
+    border-top: 1px;
+    color: #ff00ff;
+    border: 1px solid #ff00ff;
+}
+
+
+#ND #displayPreFlight #menuND #menuNdcol1,
+#ND #displayPreFlight #menuND #menuNdcol2{
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+}
+#ND #displayPreFlight #menuND #menuNdcol1{
+    left: 0px;
+    width: 99px;
+}
+#ND #displayPreFlight #menuND #menuNdcol2{
+    left: 110px;
+    width: 100px;
+}
+
+#ND #displayPreFlight #menuND #menuNdcol1 .hhh,
+#ND #displayPreFlight #menuND #menuNdcol2 .hhh{
+    color: #00ff00;
+}
+#ND #displayPreFlight #menuND #menuNdcol1.show .hhh,
+#ND #displayPreFlight #menuND #menuNdcol2.show .hhh{
+    color: #fff;
+}
+ 
+#ND #displayPreFlight #menuND #menuNdcol2 #menu201,
+#ND #displayPreFlight #menuND #menuNdcol2 #menu202,
+#ND #displayPreFlight #menuND #menuNdcol2 #menu203,
+#ND #displayPreFlight #menuND #menuNdcol2 #menu204,
+#ND #displayPreFlight #menuND #menuNdcol2 #menu205,
+#ND #displayPreFlight #menuND #menuNdcol2 #menu206,
+#ND #displayPreFlight #menuND #menuNdcol2 #menu207,
+#ND #displayPreFlight #menuND #menuNdcol2 #menu208{
+    display: none;
+}
+#ND #displayPreFlight #menuND #menuNdcol2.show #menu201,
+#ND #displayPreFlight #menuND #menuNdcol2.show #menu202,
+#ND #displayPreFlight #menuND #menuNdcol2.show #menu203,
+#ND #displayPreFlight #menuND #menuNdcol2.show #menu204,
+#ND #displayPreFlight #menuND #menuNdcol2.show #menu205,
+#ND #displayPreFlight #menuND #menuNdcol2.show #menu206,
+#ND #displayPreFlight #menuND #menuNdcol2.show #menu207,
+#ND #displayPreFlight #menuND #menuNdcol2.show #menu208{
+    display: block;
+}
+
+#ND #displayPreFlight #menuND #menuNdcol1 #menu101,
+#ND #displayPreFlight #menuND #menuNdcol1 #menu102,
+#ND #displayPreFlight #menuND #menuNdcol1 #menu103,
+#ND #displayPreFlight #menuND #menuNdcol1 #menu104{
+    display: none;
+}
+#ND #displayPreFlight #menuND #menuNdcol1.show #menu101,
+#ND #displayPreFlight #menuND #menuNdcol1.show #menu102,
+#ND #displayPreFlight #menuND #menuNdcol1.show #menu103,
+#ND #displayPreFlight #menuND #menuNdcol1.show #menu104{
+    display: block;
+}
+
+
+
+#CWP {
+    position: absolute;
+    top: 153px;
+    left: 986px;
+    width: 870px;
+    height: 231px;
+    background-image: url(../img/32.CWP2.png);
+    background-repeat: no-repeat;
+}
+
+/*
+
+#airspeedLimit {
+    position: absolute;
+    top: 955px;
+    left: 1078px;
+    width: 362px;
+    height: 103px;
+    background-image: url(../img/88.AirspeedLimit.png);
+    background-repeat: no-repeat;
+}
+*/
+
+#yokBtn{
+    font-size: 32px;
+}
+
+#yokFrm{
+    position: absolute;
+
+    top: 0px;
+    left: 0px;
+    width:  1920px;
+    height: 1080px;
+    display: none;
+}
+
+#yok{
+    
+    position:absolute;
+
+    /*
+    left:50%;
+    bottom:0;
+    transform:translate(-50%,0%);
+    */
+    width: 935px ;
+    height: 695px;
+
+
+    background-image: url(../img/140.SteerKiri.png);
+    background-repeat: no-repeat;
+    filter: drop-shadow(0px 0px 10px #fff);
+}
+
+#warningBtn,
+#cautionBtn{
+    font-size: 15px;
+
+   
+}
+
+#buttonNDMinus,
+#buttonNDPlus,
+#buttonPFDMinus,
+#buttonPFDPlus{
+    font-size: 14px;
+}
+
+#jadiMerah{
+    position: absolute;
+
+    right: 0px;
+    bottom: 0px;
+
+    height: 131px;
+    width: 92px;
+    background-image: url(../img/tcastmerah.png);
+    background-repeat: no-repeat;
+}

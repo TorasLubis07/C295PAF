@@ -1,0 +1,290 @@
+#bodyBg{
+    position: absolute;
+
+    top: 0px;
+    left: 0px;
+    width:  1920px;
+    height: 1080px;
+
+    background-image: url(../img/4.CM-2_Instrument_Panel/4.CM-2_Instrument_Panel\ Right_PAF.png);
+    background-repeat: no-repeat;
+}
+
+/*
+div {
+    border: 1px dotted red;
+}
+*/
+
+/* div{
+    overflow: hidden;
+} */
+
+#Taws {
+    position: absolute;
+    top: 580px;
+    left: 1410px;
+    width: 268px;
+    height: 80px;
+    background-image: url(../img/25.Taws.png);
+    background-repeat: no-repeat;
+}
+
+#Aoa {
+    position: absolute;
+    top: 676px;
+    left: 1467px;
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/26.AOA2.png);
+    background-repeat: no-repeat;
+}
+#Aoa #jarumAoa{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/79.JarumAOA2.png);
+    background-repeat: no-repeat;
+}
+
+#Ahs {
+    position: absolute;
+    top: 894px;
+    left: 1443px;
+    width: 220px;
+    height: 80px;
+    background-image: url(../img/27.AHS.png);
+    background-repeat: no-repeat;
+}
+
+#Timer {
+    position: absolute;
+    top: 153px;
+    left: 966px;
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/29.Timer2.png);
+    background-repeat: no-repeat;
+}
+
+#Timer #jarumJam{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/80.JarumJam2.png);
+    background-repeat: no-repeat;
+}
+
+#Timer #jarumMenit{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/81.JarumMenit2.png);
+    background-repeat: no-repeat;
+}
+
+#Timer #jarumPanjang{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/82.JarumPanjang2.png);
+    background-repeat: no-repeat;
+}
+
+#Timer #jarumPendek{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/83.JarumPendek2.png);
+    background-repeat: no-repeat;
+}
+
+#PFD {
+    position: absolute;
+
+    top: 470px;
+    left: 731px;
+    width: 569px;
+    height: 597px;
+    /*
+    top: 470px;
+    left: 154px;
+    width: 569px;
+    height: 597px;
+    */
+    background-image: url(../img/31.ND3.png);
+    background-repeat: no-repeat;
+}
+
+#PFD #PFDdisplayPreFlight{
+    position: absolute;
+    top: 42px;
+    left: 42px;
+    width: 483px;
+    height: 482px;
+}
+
+
+#PFD #PFDdisplayPreFlight.mode00-1 {
+    background-image: url(../img/144.ISAW145-PFD1_bg.png);
+    background-repeat: no-repeat;
+}
+#PFD #PFDdisplayPreFlight.mode00-2 {
+    background-image: url(../img/144.ISAW145-PFD2_bg.png);
+    background-repeat: no-repeat;
+}
+#PFD #PFDdisplayPreFlight.mode00-3 {
+    background-image: url(../img/144.ISAW145-PFD3_bg.png);
+    background-repeat: no-repeat;
+}
+
+#PFD #PFDdisplayPreFlight.mode01 {
+    background-image: url(../img/133.ISAW36-PFD1.png);
+    background-repeat: no-repeat;
+}
+#PFD #PFDdisplayPreFlight.mode02 {
+    background-image: url(../img/131.PFD-TAWSPre-Flight.png);
+    background-repeat: no-repeat;
+}
+
+
+#ND {
+    position: absolute;
+
+    top: 470px;
+    left: 154px;
+    width: 569px;
+    height: 597px;
+    
+    /*
+    top: 470px;
+    left: 731px;
+    width: 569px;
+    height: 597px;
+    */
+    background-image: url(../img/31.ND3.png);
+    background-repeat: no-repeat;
+}
+
+#ND #NDdisplayPreFlight {
+    position: absolute;
+    top: 42px;
+    left: 42px;
+    width: 483px;
+    height: 482px;
+}
+
+#ND #NDdisplayPreFlight.mode00-1{
+    background-image: url(../img/144.ISAW145-ND1_bg.png);
+    background-repeat: no-repeat;
+}
+#ND #NDdisplayPreFlight.mode00-2{
+    background-image: url(../img/144.ISAW145-ND2_bg.png);
+    background-repeat: no-repeat;
+}
+#ND #NDdisplayPreFlight.mode00-3{
+    background-image: url(../img/144.ISAW145-ND3_bg.png);
+    background-repeat: no-repeat;
+}
+
+#ND #NDdisplayPreFlight.mode01{
+    background-image: url(../img/133.ISAW36-ND.png);
+    background-repeat: no-repeat;
+}
+#ND #NDdisplayPreFlight.mode02{
+    background-image: url(../img/130.TAWSPre-Flight.png);
+    background-repeat: no-repeat;
+}
+
+#CWP {
+    position: absolute;
+    top: 153px;
+    left: 64px;
+    width: 772px;
+    height: 231px;
+    background-image: url(../img/89.CWP2Kanan.png);
+    background-repeat: no-repeat;
+}
+
+/*
+#airspeedLimit {
+    position: absolute;
+    top: 955px;
+    left: 481px;
+    width: 362px;
+    height: 103px;
+    background-image: url(../img/88.AirspeedLimit.png);
+    background-repeat: no-repeat;
+}
+*/
+
+#gpuPlag,
+#eFireL,
+#eFireR{
+    font-size: 16px;
+
+}
+#eFireL.on,
+#eFireR.on{
+    color: #FF0000;
+    text-shadow: 1px 1px 5px #FF0000;
+}
+
+#yokBtn{
+    font-size: 32px;
+}
+
+#yokFrm{
+    position: absolute;
+
+    top: 0px;
+    left: 0px;
+    width:  1920px;
+    height: 1080px;
+
+    display: none;
+}
+
+#yok{
+    position:absolute;
+    
+    /*
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    */
+
+    width: 935px ;
+    height: 695px;
+
+    background-image: url(../img/140.SteerKanan.png);
+    background-repeat: no-repeat;
+    filter: drop-shadow(0px 0px 10px #fff);
+
+
+    
+}
+
+
+#warningBtn,
+#cautionBtn{
+    font-size: 15px;
+}
+
+
+#buttonNDMinus,
+#buttonNDPlus,
+#buttonPFDMinus,
+#buttonPFDPlus{
+    font-size: 14px;
+}

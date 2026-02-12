@@ -1,0 +1,70 @@
+body{
+    user-select: none;
+    background-image: url(../img/bg222.png);
+}
+
+#LogoAurora { 
+    position: absolute;
+    top: 140px;
+    left: 706px;
+    width: 500px;
+    height: 207px;
+    background-image: url(../img/1.CB_Panel/LogoC295untukCPT.png);
+    background-repeat: no-repeat;
+}
+
+#LHMisc {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 692px;
+    height: 488px;
+    background-image: url(../img/1.CB_Panel/4.L_Misc.png);
+    background-repeat: no-repeat; 
+}
+
+#RHMisc {
+    position: absolute;
+    top: 0px;
+    left: 1228px;
+    width: 692px;
+    height: 488px;
+    background-image: url(../img/1.CB_Panel/5.R_Misc.png);
+    background-repeat: no-repeat; 
+}
+
+#Systems1 {
+    position: absolute;
+    top: 488px;
+    left: 0px;
+    width: 449px;
+    height: 592px;
+    /* outline: 1px solid #000;  */
+    /* outline-offset: -2px; */
+    background-image: url(../img/1.CB_Panel/1.Systems1.png);
+    background-repeat: no-repeat;
+}
+
+#Avionics1_2 {
+    position: absolute;
+    top: 488px;
+    left: 449px;
+    width: 1022px;
+    height: 592px;
+    /* outline: 1px solid #000; */
+    /* outline-offset: -2px; */
+    background-image: url(../img/1.CB_Panel/2.Avionics1&2.png);
+    background-repeat: no-repeat;
+}
+
+#Systems2{
+    position: absolute;
+    top: 488px;
+    left: 1471px;
+    width: 449px;
+    height: 592px;
+    /* outline: 1px solid #000; */
+    /* outline-offset: -2px; */
+    background-image: url(../img/1.CB_Panel/3.Systems2.png);
+    background-repeat: no-repeat;
+}

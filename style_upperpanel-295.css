@@ -1,0 +1,601 @@
+body{
+    background-image: url(../img/bg222.png);
+}
+
+#iceProtection {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 384px;
+    height: 568px;
+
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/1.Ice_Protection.png);
+    background-repeat: no-repeat;
+}
+
+/*  
+#iceProtection #jarumDCAmpsIcePro{
+    position: absolute;
+    top: 55px;
+    left: 131px;
+    width: 122px;
+    height: 122px;
+    background-image: url(../img/22.JarumPendek.png);
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+}*/
+
+
+#systemTest {
+    position: absolute;
+    top: 568px;
+    left: 0px;
+    width: 384px;
+    height: 188px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/2.system_Test.png);
+    background-repeat: no-repeat;
+}
+
+#externalLt {
+    position: absolute;
+    top: 756px;
+    left: 0px;
+    width: 384px;
+    height: 324px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/3.external_LT.png);
+    background-repeat: no-repeat;
+}
+
+#fuel_System {
+    position: absolute;
+    top: 0px;
+    left: 384px;
+    width: 384px;
+    height: 387px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/4.fuel_System.png);
+    background-repeat: no-repeat;
+}
+
+#flight_Control {
+    position: absolute;
+    top: 387px;
+    left: 384px;
+    width: 384px;
+    height: 254px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/5.flightControl.png);
+    background-repeat: no-repeat;
+}
+
+#propellerEngine {
+    position: absolute;
+    top: 641px;
+    left: 384px;
+    width: 384px;
+    height: 184px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/6.propellerEngine.png);
+    background-repeat: no-repeat;
+}
+
+#engineStart {
+    position: absolute;
+    top: 825px;
+    left: 384px;
+    width: 384px;
+    height: 255px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/7.engineStart.png);
+    background-repeat: no-repeat;
+}
+
+#micBus {
+    position: absolute;
+    top: 0px;
+    left: 768px;
+    width: 384px;
+    height: 67px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/8.micBus.png);
+    background-repeat: no-repeat;
+}
+
+#acInverters {
+    position: absolute;
+    top: 67px;
+    left: 768px;
+    width: 384px;
+    height: 138px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/9.acInverters.png);
+    background-repeat: no-repeat;
+}
+
+#acInverters #jarumACInverters{
+    position: absolute;
+    top: 15px;
+    left: 220px;
+    width: 122px;
+    height: 122px;
+    background-image: url(../img/22.JarumPendek.png);
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+}
+
+#dcPowerGeneration {
+    position: absolute;
+    top: 205px;
+    left: 768px;
+    width: 384px;
+    height: 876px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/10.dcPowerGeneration.png);
+    background-repeat: no-repeat;
+}
+
+#dcPowerGeneration #jarumDCAmpsLeft{
+    position: absolute;
+    top: 152px;
+    left: 18px;
+    width: 122px;
+    height: 122px;
+    background-image: url(../img/21.JarumHyd.png);
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+}
+
+#dcPowerGeneration #jarumDCAmpsRight{
+    position: absolute;
+    top: 152px;
+    left: 245px;
+    width: 122px;
+    height: 122px;
+    background-image: url(../img/21.JarumHyd.png);
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+}
+
+#dcPowerGeneration #jarumDCVoltsLeft{
+    position: absolute;
+    top: 244px;
+    left: 75px;
+    width: 122px;
+    height: 122px;
+    background-image: url(../img/22.JarumPendek.png);
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+}
+
+#dcPowerGeneration #jarumDCVoltsRight{
+    position: absolute;
+    top: 244px;
+    left: 190px;
+    width: 122px;
+    height: 122px;
+    background-image: url(../img/22.JarumPendek.png);
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+}
+
+#dcPowerGeneration #jarumDCAmpsLeft2{
+    position: absolute;
+    top: 510px;
+    left: 6px;
+    width: 122px;
+    height: 122px;
+    background-image: url(../img/22.JarumPendek.png);
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+}
+
+#dcPowerGeneration #jarumDCAmpsRight2{
+    position: absolute;
+    top: 510px;
+    left: 259px;
+    width: 122px;
+    height: 122px;
+    background-image: url(../img/22.JarumPendek.png);
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+}
+
+#hydraulicSys {
+    position: absolute;
+    top: 0px;
+    left: 1152px;
+    width: 384px;
+    height: 323px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/11.dcPowerGeneration.png);
+    background-repeat: no-repeat;
+}
+#hydraulicSys #jarumHydQty{
+    position: absolute;
+    top:70px;
+    left: 40px;
+    width: 122px;
+    height: 122px;
+    background-image: url(../img/22.JarumPendek.png);
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+}
+
+#hydraulicSys #jarumHyd{
+    position: absolute;
+    top: 143px;
+    left: 113px;
+    width: 122px;
+    height: 122px;
+    background-image: url(../img/21.JarumHyd.png);
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+}
+
+#hydraulicSys #jarumBrakeLeft{
+    position: absolute;
+    top: 210px;
+    left: 23px;
+    width: 122px;
+    height: 122px;
+    background-image: url(../img/22.JarumPendek.png);
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+}
+
+#hydraulicSys #jarumBrakeRight{
+    position: absolute;
+    top: 210px;
+    left: 202px;
+    width: 122px;
+    height: 122px;
+    background-image: url(../img/22.JarumPendek.png);
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+}
+
+#Fire {
+    position: absolute;
+    top: 323px;
+    left: 1152px;
+    width: 384px;
+    height: 295px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/12.Fire.png);
+    background-repeat: no-repeat;
+}
+
+#fltDeckLt {
+    position: absolute;
+    top: 618px;
+    left: 1152px;
+    width: 384px;
+    height: 166px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/13.fltDeckLT.png);
+    background-repeat: no-repeat;
+}
+
+#voiceRecorder {
+    position: absolute;
+    top: 784px;
+    left: 1152px;
+    width: 384px;
+    height: 140px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/14.voiceRecorder.png);
+    background-repeat: no-repeat;
+}
+
+#featherApr {
+    position: absolute;
+    top: 924px;
+    left: 1152px;
+    width: 384px;
+    height: 157px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/15.featherApr.png);
+    background-repeat: no-repeat;
+}
+
+/*  
+#airInletAntiIce {
+    position: absolute;
+    top: 0px;
+    left: 384px;
+    width: 384px;
+    height: 195px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/4.AirInletTransparant.Shadow.png);
+    background-repeat: no-repeat;
+}
+
+#fuel {
+    position: absolute;
+    top: 195px;
+    left: 384px;
+    width: 384px;
+    height: 175px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/5.FuelTransparant.Shadow.png);
+    background-repeat: no-repeat;
+}
+
+#fuel #jarumFuelLeft{
+    position: absolute;
+    top: 21px;
+    left: 51px;
+    width: 122px;
+    height: 122px;
+    background-image: url(../img/21.JarumHyd.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 50%;
+
+}
+
+#fuel #jarumFuelRight{
+    position: absolute;
+    top: 21px;
+    left: 213px;
+    width: 122px;
+    height: 122px;
+
+    background-image: url(../img/21.JarumHyd.png);
+    background-repeat: no-repeat;
+    background-position: center;
+
+    border-radius: 50%;
+}
+
+#gaugeSelect {
+    position: absolute;
+    top: 370px;
+    left: 384px;
+    width: 384px;
+    height: 430px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/6.GaugeSelectTransparant.Shadow.png);
+    background-repeat: no-repeat;
+}
+
+#universalAvionics {
+    position: absolute;
+    top: 812px;
+    left: 1152px;
+    width: 384px;
+    height: 73px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/13.UniversalTransparant.Shadow.png);
+    background-repeat: no-repeat;
+}
+
+#cvrMic {
+    position: absolute;
+    top: 885px;
+    left: 1152px;
+    width: 384px;
+    height: 71px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/14.CVRTransparant.Shadow.png);
+    background-repeat: no-repeat;
+}
+
+#missionPower {
+    position: absolute;
+    top: 956px;
+    left: 1152px;
+    width: 384px;
+    height: 124px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/15.MissionPowerTransparant.Shadow.png);
+    background-repeat: no-repeat;
+}
+*/
+
+#hydUtility {
+    position: absolute;
+    top: 0px;
+    left: 1536px;
+    width: 384px;
+    height: 130px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/16.hydUtility.png);
+    background-repeat: no-repeat;
+}
+
+#cargoDoor {
+    position: absolute;
+    top: 130px;
+    left: 1536px;
+    width: 384px;
+    height: 173px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/17.CargoDoor.png);
+    background-repeat: no-repeat;
+}
+
+#airConditioning {
+    position: absolute;
+    top: 303px;
+    left: 1536px;
+    width: 384px;
+    height: 510px;
+
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/18.airConditioning.png);
+    background-repeat: no-repeat;
+}
+
+#airConditioning #jarumCabinTemp{
+    position: absolute;
+    top: 367px;
+    left: 131px;
+    width: 122px;
+    height: 122px;
+    background-image: url(../img/22.JarumPendek.png);
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+}
+
+
+#internalLT {
+    position: absolute;
+    top: 813px;
+    left: 1536px;
+    width: 384px;
+    height: 267px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/2.Overhead_Panel/19.internalLT.png);
+    background-repeat: no-repeat;
+}
+
+
+
+#battStatus1,
+#battStatus2{
+    font-family: 'seven-14-font';
+    font-size: 12px;
+    
+    position: absolute;
+
+    color: #ff9933;
+
+    left: 160px;
+    right: 160px;
+    text-align: center;
+}
+
+#battStatus1{
+    top: 50px;
+}
+#battStatus2{
+    top: 130px;
+}
+
+#warmBattlamp1,
+#warmBattlamp2,
+#hotBattlamp1,
+#hotBattlamp2{
+    position: absolute;
+
+    width: 8px;
+    height: 8px;
+    border-radius: 4px;
+    border: 1px solid #000;
+}
+#warmBattlamp1,
+#warmBattlamp2{
+    
+    left: 221px;
+}
+#warmBattlamp1.glow,
+#warmBattlamp2.glow{
+    background-color: #ff9933;
+}
+#hotBattlamp1,
+#hotBattlamp2{
+    
+    left: 155px;
+}
+#hotBattlamp1.glow,
+#hotBattlamp2.glow{
+    background-color: #ff3333;
+}
+#warmBattlamp1,
+#hotBattlamp1{
+    top: 54px;
+}
+#warmBattlamp2,
+#hotBattlamp2{
+    top: 130px;
+}

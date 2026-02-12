@@ -1,0 +1,119 @@
+body{
+
+    background-image: url(../img/Monitor2/Bg.MonitorBawah.png);
+    background-repeat: no-repeat;
+}
+
+.ffss{
+    overflow: hidden;
+}
+
+#Kosong1 {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 370px;
+    height: 128px;
+    background-image: url(../img/Monitor2/1.Kosong_1.png);
+    background-repeat: no-repeat;
+}
+
+#ConstantTorque {
+    position: absolute;
+    top: 128px;
+    left: 0px;
+    width: 370px;
+    height: 227px;
+    background-image: url(../img/Monitor2/2.Constant_Torque.png);
+    background-repeat: no-repeat;
+}
+
+#Kosong2 {
+    position: absolute;
+    top: 354px;
+    left: 0px;
+    width: 370px;
+    height: 155px;
+    background-image: url(../img/Monitor2/3.Kosong_2.png);
+    background-repeat: no-repeat;
+}
+
+#Kosong3 {
+    position: absolute;
+    top: 0px;
+    left: 370px;
+    width: 369px;
+    height: 124px;
+    background-image: url(../img/Monitor2/4.Kosong_3.png);
+    background-repeat: no-repeat;
+}
+
+#PushAlt{
+    position: absolute;
+    top: 124px;
+    left: 370px;
+    width: 369px;
+    height: 201px;
+    background-image: url(../img/Monitor2/5.CRS_HDG.png);
+    background-repeat: no-repeat;
+}
+
+#RudderTrim {
+    position: absolute;
+    top: 324px;
+    left: 370px;
+    width: 369px;
+    height: 185px;
+    background-image: url(../img/Monitor2/6.Rudder_Trim.png);
+    background-repeat: no-repeat;
+}
+
+#Holding {
+    position: absolute;
+    top: 0px;
+    left: 739px;
+    width: 541px;
+    height: 361px;
+    background-image: url(../img/Monitor2/7.Keyboard.png);
+    background-repeat: no-repeat;
+}
+
+#Holding .on{
+    text-shadow: none !important;
+}
+
+#ModeRange{
+    position: absolute;
+    top: 360px;
+    left: 739px;
+    width: 541px;
+    height: 149px;
+    background-image: url(../img/Monitor2/8.Mode_Range.png);
+    background-repeat: no-repeat;
+}
+
+#PanelAtas {
+    position: absolute;
+    top: 509px;
+    left: 370px;
+    width: 674px;
+    height: 512px;
+    background-image: url(../img/Monitor2/9.Emer_Trim.png);
+    background-repeat: no-repeat;
+}
+
+#knobTorSelect{
+    color: #000;
+}
+
+/* ============= 295 ============= */
+
+#PanelAtas {
+    position: absolute;
+    top: 509px;
+    left: 370px;
+    width: 674px;
+    height: 512px;
+    background-image: url(../img/Monitor2/9.Emer_Trim.png);
+    background-repeat: no-repeat;
+}

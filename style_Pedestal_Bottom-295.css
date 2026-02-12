@@ -1,0 +1,214 @@
+body{
+
+    background-image: url(../img/9.Pedestal_Bottom/11.Background_Pedestal_Bottom.png);
+    background-repeat: no-repeat;
+}
+
+.ffss{
+    overflow: hidden;
+}
+
+/* ============= 295 ============= */
+#Engaged {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 429px;
+    height: 159px;
+    background-image: url(../img/9.Pedestal_Bottom/1.Engaged.png);
+    background-repeat: no-repeat;
+}
+
+#AttHdg_Left {
+    position: absolute;
+    top: 159px;
+    left: 0px;
+    width: 429px;
+    height: 83px;
+    background-image: url(../img/9.Pedestal_Bottom/2.Att_Hdg.png);
+    background-repeat: no-repeat;
+}
+
+#Srch_Gain {
+    position: absolute;
+    top: 0px;
+    left: 429px;
+    width: 422px;
+    height: 159px;
+    background-image: url(../img/9.Pedestal_Bottom/3.Srch_Gain.png);
+    background-repeat: no-repeat;
+}
+
+#Rudder_Trim {
+    position: absolute;
+    top: 159px;
+    left: 429px;
+    width: 422px;
+    height: 140px;
+    background-image: url(../img/9.Pedestal_Bottom/4.Rudder_Trim.png);
+    background-repeat: no-repeat;
+}
+
+#Stby_Trims {
+    position: absolute;
+    top: 299px;
+    left: 429px;
+    width: 422px;
+    height: 251px;
+    background-image: url(../img/9.Pedestal_Bottom/5.Stby_Trims.png);
+    background-repeat: no-repeat;
+}
+
+#Flt_Cont_Disc {
+    position: absolute;
+    top: 550px;
+    left: 429px;
+    width: 422px;
+    height: 177px;
+    background-image: url(../img/9.Pedestal_Bottom/6.Flt_Cont_Disc.png);
+    background-repeat: no-repeat;
+}
+
+#Mic_Boom {
+    position: absolute;
+    top: 727px;
+    left: 429px;
+    width: 422px;
+    height: 128px;
+    background-image: url(../img/9.Pedestal_Bottom/7.Mic_Boom.png);
+    background-repeat: no-repeat;
+}
+
+#Oxygen {
+    position: absolute;
+    top: 855px;
+    left: 429px;
+    width: 422px;
+    height: 170px;
+    background-image: url(../img/9.Pedestal_Bottom/8.Oxygen.png);
+    background-repeat: no-repeat;
+}
+
+#Aerial_Dlvy {
+    position: absolute;
+    top: 0px;
+    left: 851px;
+    width: 429px;
+    height: 159px;
+    background-image: url(../img/9.Pedestal_Bottom/9.Aerial_Dlvy.png);
+    background-repeat: no-repeat;
+}
+
+#AttHdg_Right {
+    position: absolute;
+    top: 159px;
+    left: 851px;
+    width: 429px;
+    height: 83px;
+    background-image: url(../img/9.Pedestal_Bottom/10.AttHdg_Right.png);
+    background-repeat: no-repeat;
+}
+
+/* ============= 295 ============= */
+
+/* 
+#Kosong1 {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 370px;
+    height: 128px;
+    background-image: url(../img/Monitor2/1.Kosong_1.png);
+    background-repeat: no-repeat;
+}
+
+#ConstantTorque {
+    position: absolute;
+    top: 128px;
+    left: 0px;
+    width: 370px;
+    height: 227px;
+    background-image: url(../img/Monitor2/2.Constant_Torque.png);
+    background-repeat: no-repeat;
+}
+
+#Kosong2 {
+    position: absolute;
+    top: 354px;
+    left: 0px;
+    width: 370px;
+    height: 155px;
+    background-image: url(../img/Monitor2/3.Kosong_2.png);
+    background-repeat: no-repeat;
+}
+
+#Kosong3 {
+    position: absolute;
+    top: 0px;
+    left: 370px;
+    width: 369px;
+    height: 124px;
+    background-image: url(../img/Monitor2/4.Kosong_3.png);
+    background-repeat: no-repeat;
+}
+ 
+#PushAlt{
+    position: absolute;
+    top: 124px;
+    left: 370px;
+    width: 369px;
+    height: 201px;
+    background-image: url(../img/Monitor2/5.CRS_HDG.png);
+    background-repeat: no-repeat;
+}
+
+#RudderTrim {
+    position: absolute;
+    top: 324px;
+    left: 370px;
+    width: 369px;
+    height: 185px;
+    background-image: url(../img/Monitor2/6.Rudder_Trim.png);
+    background-repeat: no-repeat;
+}
+
+#Holding {
+    position: absolute;
+    top: 0px;
+    left: 739px;
+    width: 541px;
+    height: 361px;
+    background-image: url(../img/Monitor2/7.Keyboard.png);
+    background-repeat: no-repeat;
+}
+
+#Holding .on{
+    text-shadow: none !important;
+}*/
+/*  
+#ModeRange{
+    position: absolute;
+    top: 360px;
+    left: 739px;
+    width: 541px;
+    height: 149px;
+    background-image: url(../img/Monitor2/8.Mode_Range.png);
+    background-repeat: no-repeat;
+}
+
+#PanelAtas {
+    position: absolute;
+    top: 509px;
+    left: 370px;
+    width: 674px;
+    height: 512px;
+    background-image: url(../img/Monitor2/9.Emer_Trim.png);
+    background-repeat: no-repeat;
+}
+
+#knobTorSelect{
+    color: #000;
+}*/
+
+
+

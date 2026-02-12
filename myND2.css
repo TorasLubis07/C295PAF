@@ -1,0 +1,1007 @@
+.nd {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background-color: #000;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.nd .abs-frm {
+    top: 2px;
+    left: 2px;
+    right: 2px;
+    bottom: 2px;
+    border: 2px solid #fff;
+    border-radius: 9px;
+}
+
+.nd .abs {
+    position: absolute;
+}
+
+.nd .mid-from-left {
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+
+.nd .mid-from-top {
+    top: 50%;
+    transform: translate(0%, -50%);
+}
+
+.nd .mid-from-mid {
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.nd .roll-frm {
+    overflow: hidden;
+}
+
+.nd .roll-frm,
+.nd .heading-frm {
+    width: 270px;
+    height: 270px;
+    border: 1px solid #fff;
+}
+
+.nd .roll-frm {
+    top: 15px;
+}
+
+.nd .heading-frm {
+    top: 36%;
+    border-radius: 50%;
+}
+
+
+.nd .vor,
+.nd .heading,
+.nd .marking,
+.nd .heading-bug {
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+
+}
+
+
+/* testing slider */
+input[type="range"] {
+    width: 50%;
+}
+
+/* Heading bug */
+
+.nd .bug {
+    top: -20px;
+    left: 50%;
+    height: 20px;
+    width: 20px;
+    clip-path: polygon(50% 100%, 100% 40%, 100% 100%, 0 100%, 0 40%);
+    background-color: rgb(0, 225, 255);
+
+    transform: translateX(-50%);
+}
+
+/* Heading bug line */
+
+.nd .bug-line {
+    top: 0;
+    left: 50%;
+    height: 50%;
+    width: 0px;
+    border-left: 1px rgb(0, 225, 255) dashed;
+    transform: translateX(-50%);
+
+}
+
+
+.nd .vor-triangle {
+
+    top: 10%;
+
+    height: 10px;
+    width: 10px;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+
+    background-color: magenta;
+}
+
+.nd .vor-line-1 {
+    width: 1px;
+    top: 10%;
+    height: 30%;
+
+    background-color: magenta;
+}
+
+.nd .vor-line-2 {
+
+    width: 1px;
+    bottom: 10%;
+    height: 30%;
+    background-color: magenta;
+}
+
+.nd .vor-box {
+    width: 40%;
+    top: 40%;
+    bottom: 40%;
+}
+
+.nd .vor-box-line {
+    width: 1px;
+    top: 1px;
+    bottom: 1px;
+
+    left: 50%;
+    background-color: magenta;
+    transform: translate(-50%, 0%);
+}
+
+
+.nd .vor-box-dot {
+    width: 5px;
+    height: 5px;
+    background-color: #fff;
+
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.nd .vor-box-dot.dot-1 {
+    left: 0%;
+}
+
+.nd .vor-box-dot.dot-2 {
+    left: 25%;
+}
+
+.nd .vor-box-dot.dot-3 {
+    left: 50%;
+}
+
+.nd .vor-box-dot.dot-4 {
+    left: 75%;
+}
+
+.nd .vor-box-dot.dot-5 {
+    left: 100%;
+}
+
+
+
+
+.nd .marking .line {
+    background-color: #fff;
+    width: 1px;
+}
+
+.nd .marking .line.sort-top {
+    top: 0px;
+    height: 5px;
+}
+
+.nd .marking .line.sort-top-2 {
+    top: 5px;
+    height: 5px;
+}
+
+.nd .marking .line.long-top {
+    top: 0px;
+    height: 10px;
+}
+
+.nd .marking .line.sort-bottom {
+    bottom: 0px;
+    height: 5px;
+}
+
+.nd .marking .line.long-bottom {
+    bottom: 0px;
+    height: 10px;
+}
+
+.nd .heading-val-triangle,
+.nd .marking .triangle {
+    width: 10px;
+    height: 10px;
+    background-color: #fff;
+}
+
+
+.nd .marking .ball-frm {
+
+
+
+    width: 100px;
+
+    height: 5px;
+
+    top: 22px;
+}
+
+.nd .marking .ball {
+    background-color: #fff;
+
+    width: 16px;
+    height: 5px;
+
+    top: 0px;
+    clip-path: polygon(16% 0%, 84% 0%, 100% 100%, 0% 100%);
+}
+
+.nd .marking .ball-inner {
+    background-color: #000;
+
+    width: 14px;
+    height: 3px;
+
+    top: 1px;
+    left: 1px;
+    clip-path: polygon(16% 0%, 84% 0%, 96% 100%, 4% 100%);
+}
+
+
+.nd .heading-val-triangle,
+.nd .marking .triangle.top {
+    top: 0px;
+    clip-path: polygon(50% 100%, 0 0, 100% 0);
+}
+
+.nd .marking .triangle.bottom {
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+.nd .roll .triangle.bottom {
+    top: 11px;
+}
+
+.nd .marking .num {
+    width: 20px;
+    height: 20px;
+}
+
+.nd .marking .num.top {
+    top: 10px;
+}
+
+.nd .marking .num.bottom {
+    bottom: 10px;
+}
+
+.nd span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    font-size: 12px;
+}
+
+.nd img {
+    width: 100%;
+    height: 100%;
+}
+
+.nd .heading-val {
+    height: 20px;
+    width: 50px;
+    border: 1px solid #fff;
+    top: -35px;
+}
+
+.nd .heading-val-triangle {
+    top: -13px;
+}
+
+.nd .pitch-frm {
+    top: 30px;
+    bottom: 30px;
+    width: 100px;
+    overflow: hidden;
+
+
+
+}
+
+.nd .pitch-mark-frm {
+    width: 100%;
+}
+
+.nd .pitch-frm .pitch-mark {
+    width: 100px;
+    height: 10px;
+
+
+}
+
+.nd .pitch-frm .pitch-mark .line {
+    height: 1px;
+    background-color: #fff;
+}
+
+.nd .pitch-frm .pitch-mark .line.sort {
+    width: 20px;
+}
+
+.nd .pitch-frm .pitch-mark .line.super-sort {
+    width: 10px;
+}
+
+.nd .pitch-frm .pitch-mark .line.long {
+    width: 50px;
+}
+
+.nd .pitch-frm .pitch-mark span.left {
+    left: 10px;
+}
+
+.nd .pitch-frm .pitch-mark span.right {
+    left: 90px;
+}
+
+.nd .center-line-1 {
+    background-color: #ffcc00;
+    height: 40px;
+    width: 100px;
+
+    clip-path: polygon(50% 50%, 100% 100%, 50% 75%, 0% 100%);
+}
+
+.nd .center-line-1-inner {
+    background-color: #000;
+
+    top: 1px;
+    bottom: 1px;
+    left: 1px;
+    right: 1px;
+
+    clip-path: polygon(50% 53%, 92% 96%, 50% 73%, 8% 96%);
+}
+
+.nd .center-line-1-inner-2 {
+    background-color: #ffcc00;
+    height: 100%;
+    width: 1px;
+}
+
+.nd .center-line-2,
+.nd .center-line-3 {
+    background-color: #ffcc00;
+    height: 7px;
+    width: 60px;
+    border: 1px solid #000;
+}
+
+.nd .center-line-4 {
+    background-color: #fff;
+    height: 1px;
+    width: 500px;
+}
+
+.nd .center-line-2 {
+    /*clip-path: polygon(25% 40%, 100% 40%, 100% 60%, 25% 60%, 0% 50%);*/
+
+    right: -50px;
+}
+
+.nd .center-line-3 {
+    /*clip-path: polygon(0% 40%, 75% 40%, 100% 50%, 75% 60%, 0% 60%);*/
+
+    left: -50px;
+}
+
+.nd .pitch-horizon-top {
+    left: -50%;
+    right: -50%;
+    background-image: linear-gradient(#0033cc, #3399ff);
+}
+
+.nd .pitch-horizon-bottom {
+
+    border-top: 1px solid #fff;
+
+    left: -50%;
+    right: -50%;
+    background-color: #996633;
+}
+
+.nd .speed-frm,
+.nd .altitude-frm {
+    border: 1px solid #fff;
+    width: 70px;
+    height: 300px;
+    top: 20px;
+
+    overflow: hidden;
+
+}
+
+.nd .speed-frm {
+    left: 20px;
+}
+
+.nd .altitude-frm {
+    right: 20px;
+}
+
+.nd .altitude-frm .altitude-mark-frm,
+.nd .speed-frm .speed-mark-frm {
+
+    left: 0px;
+    right: 0px;
+
+
+}
+
+.nd .speed-frm .speed-mark-frm .speed-mark,
+.nd .altitude-frm .altitude-mark-frm .altitude-mark {
+    left: 0px;
+    right: 0px;
+    height: 16px;
+}
+
+.nd .speed-frm .speed-mark-frm .speed-mark .line,
+.nd .altitude-frm .altitude-mark-frm .altitude-mark .line {
+    width: 10px;
+    height: 1px;
+    background-color: #fff;
+}
+
+.nd .altitude-frm .altitude-mark-frm .altitude-mark .line {
+    left: 0px;
+}
+
+.nd .speed-frm .speed-mark-frm .speed-mark .line {
+    right: 0px;
+}
+
+.nd .speed-frm .speed-mark-frm .speed-mark .num,
+.nd .altitude-frm .altitude-mark-frm .altitude-mark .num {
+    color: #fff;
+    padding: 0px;
+    font-size: 20px;
+}
+
+.nd .altitude-frm .altitude-mark-frm .altitude-mark .num {
+    right: 5px;
+}
+
+.nd .speed-frm .speed-mark-frm .speed-mark .num {
+    right: 15px;
+}
+
+.nd .speed-frm .speed-mark-frm .speed-mark small,
+.nd .altitude-frm .altitude-mark-frm .altitude-mark small {
+    font-size: 15px;
+}
+
+.nd .altitude-frm .altitude-mark-txt {
+    background-color: #fff;
+    width: 70px;
+    height: 70px;
+    clip-path: polygon(25% 25%, 62.5% 25%, 62.5% 12.5%, 100% 12.5%, 100% 25%, 100% 87.25%, 62.5% 87.25%, 62.5% 75%, 25% 75%, 0% 50%);
+}
+
+.nd .altitude-frm .altitude-mark-txt::before {
+    position: absolute;
+    content: "";
+    display: block;
+    top: 2px;
+    bottom: 2px;
+    left: 1px;
+    right: 0px;
+    background-color: #000;
+
+    clip-path: polygon(25% 25%, 62.5% 25%, 62.5% 12.5%, 100% 12.5%, 100% 25%, 100% 87.25%, 62.5% 87.25%, 62.5% 75%, 25% 75%, 0% 50%);
+}
+
+/*
+clip-path: polygon(0% 25%, 37.5% 25%, 37.38% 11.84%, 74.74% 11.84%, 75% 25%, 100% 50%, 75% 75%, 75.05% 87.46%, 37.38% 87.46%, 37.5% 75.38%, 0% 75%);background-color: #000000
+*/
+
+.nd .speed-frm .speed-mark-txt {
+    background-color: #fff;
+    width: 70px;
+    height: 70px;
+    clip-path: polygon(0% 25%, 37.5% 25%, 37.38% 11.84%, 74.74% 11.84%, 75% 25%, 100% 50%, 75% 75%, 75.05% 87.46%, 37.38% 87.46%, 37.5% 75.38%, 0% 75%);
+}
+
+.nd .speed-frm .speed-mark-txt::before {
+    position: absolute;
+
+    content: "";
+    display: block;
+
+    top: 2px;
+    bottom: 2px;
+    left: 0px;
+    right: 1px;
+    background-color: #000;
+
+    clip-path: polygon(0% 25%, 37.5% 25%, 37.38% 11.84%, 74.74% 11.84%, 75% 25%, 100% 50%, 75% 75%, 75.05% 87.46%, 37.38% 87.46%, 37.5% 75.38%, 0% 75%);
+}
+
+
+.nd .altitude-mark-val-txt {
+
+    color: #fff;
+
+    width: 50px;
+    height: 30px;
+
+    right: 0px;
+
+    font-size: 18px;
+
+    text-align: right;
+}
+
+.nd .speed-mark-val-txt {
+    color: #fff;
+
+    width: 50px;
+    height: 30px;
+
+    left: 0px;
+
+    font-size: 18px;
+
+    z-index: 9999999;
+}
+
+.nd .speed-mark-val-txt .num-num {
+    right: 0px;
+
+
+}
+
+
+
+
+.nd-abs {
+    position: absolute;
+}
+
+.nd-mid {
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.nd-mid-from-top {
+    top: 50%;
+    transform: translate(0%, -50%);
+}
+
+.nd-mid-from-left {
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+
+.nd-line-frm {
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+}
+
+.nd-line-top-0-5,
+.nd-line-top-5-10,
+.nd-line-top--10-10,
+.nd-line-top-0-10,
+.nd-line-top-0-100,
+.nd-line-bottom-0-5,
+.nd-line-bottom-0-10 {
+    width: 1px;
+    background-color: #fff;
+}
+
+.nd-line-top--10-10 {
+    top: -10px;
+    height: 10px;
+}
+
+.nd-line-top-0-5 {
+    top: 0px;
+    height: 5px;
+}
+
+.nd-line-top-5-10 {
+    top: 5px;
+    height: 5px;
+}
+
+.nd-line-top-0-100 {
+    top: 0px;
+    height: 100%;
+}
+
+.nd-line-top-0-10 {
+    top: 0px;
+    height: 10px;
+}
+
+.nd-line-top-triangle,
+.nd-line-bottom-triangle {
+    top: 0px;
+    width: 10px;
+    height: 10px;
+    background-color: #fff;
+}
+
+.nd-line-top-triangle {
+    clip-path: polygon(50% 100%, 0 0, 100% 0);
+}
+
+.nd-line-bottom-triangle {
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+.nd-line-bottom-0-5 {
+    bottom: 0px;
+    height: 5px;
+}
+
+.nd-line-bottom-0-10 {
+    bottom: 0px;
+    height: 10px;
+}
+
+
+.nd-rate-frm {
+
+
+    width: 100px;
+    height: 140px;
+
+    right: 20px;
+    bottom: 20px;
+
+    overflow: hidden;
+}
+
+.nd-rate-scale-frm {
+
+    width: 240px;
+    height: 240px;
+
+    border: 1px solid #fff;
+    border-radius: 50%;
+
+    top: -50px;
+    left: 30px;
+}
+
+.nd-rate-num {
+
+    height: 15px;
+    width: 15px;
+
+
+    top: -25px;
+
+    z-index: 999999;
+
+    color: #fff;
+}
+
+.nd-rate-numVal {
+
+    height: 20px;
+    width: 40px;
+
+    border: 1px solid #fff;
+
+    left: 27px;
+    background-color: #000;
+}
+
+/* frans ND */
+.nd .report {
+    top: 2px;
+    left: 4px;
+    height: 108px;
+    width: 98%;
+    border: 2px solid white;
+    border-radius: 5px;
+}
+.nd .border{
+    top: -2px;
+    left: 64%;
+    height: 100%;
+    width: 100px;
+    border: 2px solid white;
+}
+
+/* KIRI */
+.nd .FR{
+    top: 10px;
+    left: 5px;
+    color: rgb(62, 255, 62);
+}
+.nd .TO{
+    top: 32px;
+    left: 5px;
+    color: cyan;
+}
+.nd .NX{
+    top: 55px;
+    left: 5px;
+    color: rgb(62, 255, 62);
+}
+.nd .DEST{
+    top: 78px;
+    left: 5px;
+    color: rgb(62, 255, 62);
+}
+
+/* KANAN1 */
+.nd .PPOS{
+    top: 10px;
+    left: 40px;
+    color: rgb(62, 255, 62);
+}
+.nd .WICN{
+    top: 32px;
+    left: 40px;
+    color: cyan;
+}
+.nd .PRATU{
+    top: 55px;
+    left: 40px;
+    color: rgb(62, 255, 62);
+}
+.nd .WICC{
+    top: 78px;
+    left: 50px;
+    color: rgb(62, 255, 62);
+}
+
+/* KANAN2 */
+.nd .WICN1{
+    top: 32px;
+    left: 110px;
+    color: cyan;
+}
+.nd .PRATU1{
+    top: 55px;
+    left: 110px;
+    color: rgb(62, 255, 62);
+}
+.nd .WICC1{
+    top: 78px;
+    left: 110px;
+    color: rgb(62, 255, 62);
+}
+
+/* KANAN3 */
+.nd .WICN2{
+    top: 32px;
+    left: 160px;
+    color: cyan;
+}
+.nd .PRATU2{
+    top: 55px;
+    left: 160px;
+    color: rgb(62, 255, 62);
+}
+.nd .WICC2{
+    top: 78px;
+    left: 160px;
+    color: rgb(62, 255, 62);
+}
+
+/* KANAN4 */
+.nd .FUEL{
+    top: 10px;
+    left: 205px;
+    color: rgb(62, 255, 62);
+    text-decoration: underline rgb(62, 255, 62);
+}
+.nd .WICN3{
+    top: 32px;
+    left: 205px;
+    color: cyan;
+}
+.nd .PRATU3{
+    top: 55px;
+    left: 205px;
+    color: rgb(62, 255, 62);
+}
+.nd .WICC3{
+    top: 78px;
+    left: 205px;
+    color: rgb(62, 255, 62);
+}
+
+/* KANAN5 */
+.nd .WEIGHT{
+    top: 10px;
+    left: 250px;
+    color: rgb(62, 255, 62);
+    text-decoration: underline rgb(62, 255, 62);
+}
+.nd .WICN4{
+    top: 32px;
+    left: 260px;
+    color: cyan;
+}
+.nd .PRATU4{
+    top: 55px;
+    left: 260px;
+    color: rgb(62, 255, 62);
+}
+.nd .WICC4{
+    top: 78px;
+    left: 260px;
+    color: rgb(62, 255, 62);
+}
+.nd .UTC{
+    top: 5px;
+    left: 2px;
+    color: rgb(62, 255, 62);
+}
+.nd .ETA{
+    top: 35px;
+    left: 2px;
+    color: rgb(62, 255, 62);
+}
+.nd .SAT{
+    top: 60px;
+    left: 7px;
+    color: rgb(255, 255, 255);
+}
+.nd .ISA{
+    top: 83px;
+    left: 7px;
+    color: rgb(255, 255, 255);
+}
+/* FMS */
+.nd .FMS {
+    top: 83%;
+    left: 14px;
+    height: 95px;
+    width: 73px;
+    /* border: 1px solid red; */
+    color: red;
+    font-size: 12px;
+}
+
+.nd .INPUT1 {
+    top: 18px;
+    left: 1px;
+    color: red;
+}
+
+.nd .INPUT2 {
+    top: 34px;
+    left: 1px;
+    color: red;
+}
+
+.nd .INPUT3 {
+    top: 48px;
+    left: 1px;
+    color: red;
+}
+
+.nd .INPUT4 {
+    top: 63px;
+    left: 1px;
+    color: red;
+}
+
+/* VOR3 */
+.nd .VOR3 {
+    top: 83%;
+    right: 14px;
+    height: 95px;
+    width: 73px;
+    text-align: right;
+    /* border: 1px solid red; */
+    color: red;
+    font-size: 12px;
+}
+
+.nd .INPUT5 {
+    top: 18px;
+    right: 1px;
+    color: red;
+}
+
+.nd .INPUT6 {
+    top: 34px;
+    right: 1px;
+    color: red;
+}
+
+.nd .INPUT7 {
+    top: 48px;
+    right: 1px;
+    color: red;
+}
+
+.nd .INPUT8 {
+    top: 63px;
+    right: 1px;
+    color: red;
+}
+
+
+/* Simbol VOR */
+.nd .VOR1{
+    top: 70%;
+    left: 5px;
+    height: 48px;
+    width: 30px;
+    /* border: 1px solid rgb(62, 255, 62); */
+    font-size: 12px;
+}
+.nd .VOR2{
+    top: -4px;
+    left: 2px;
+    color: red
+
+}
+.nd .circle{
+    top: 60%;
+    left: 17%;
+    height: 10px;
+    width: 10px;
+    transform: translateX(50%);
+    background-color: red;
+    clip-path: circle(50% at 50% 50%);
+}
+
+.nd .line1{
+    top: 16px;
+    left: 47%;
+    height: 30px;
+    width: 2px;
+    background-color: red;
+}
+
+
+/* Simbol ADF */
+.nd .ADF{
+        top: 70%;
+    left: 93%;
+    height: 48px;
+    width: 30px;
+    /* border: 1px solid orange; */
+    font-size: 12px;
+}
+.nd .ADF1{
+    top: -4px;
+    left: 0px;
+    color: red;
+}
+.nd .line2{
+    top: 16px;
+    left: 46%;
+    height: 15px;
+    width: 1.5px;
+    background-color: red;
+}
+.nd .KOTAK{
+    top: 30.5px;
+    left: 37%;
+    height: 5px;
+    width: 5px;
+    rotate: 44deg;
+    border: 1.5px solid red;
+}
+.nd .half{
+    top: 36px;
+    left: 37%;
+    height: 10px;
+    width: 5px;
+    border-left: 1.5px solid red;
+    border-right: 1.5px solid red;
+}

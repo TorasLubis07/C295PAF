@@ -1,0 +1,1205 @@
+body{
+
+    background-image: url(../img/5.Center_Instrument_Panel/5.Center_Instrument\ Panel_PAF.png);
+    background-repeat: no-repeat;
+}
+
+/*
+div{
+    border:  1px dashed #f00;
+}
+*/
+div{
+    overflow: hidden;
+}
+#Cabin {
+    position: absolute;
+    top: 2px;
+    left: 37px;
+    width: 367px;
+    height: 159px;
+    background-image: url(../img/36.Cabin2.png);
+    background-repeat: no-repeat;
+}
+#Cabin #jarumDiff{
+    position: absolute;
+    top: 25px;
+    left: 36px;
+    width: 94px;
+    height: 94px;
+    background-image: url(../img/108.JarumCabin1.png);
+    background-repeat: no-repeat;
+}
+#Cabin #jarumAlt{
+    position: absolute;
+    top: 25px;
+    left: 135px;
+    width: 94px;
+    height: 94px;
+    background-image: url(../img/108.JarumCabin1.png);
+    background-repeat: no-repeat;
+}
+#Cabin #jarumRate{
+    position: absolute;
+    top: 25px;
+    left: 234px;
+    width: 94px;
+    height: 94px;
+    background-image: url(../img/108.JarumCabin1.png);
+    background-repeat: no-repeat;
+}
+
+#MstrElec {
+    position: absolute;
+    top: 2px;
+    left: 405px;
+    width: 282px;
+    height: 159px;
+    background-image: url(../img/37.MstrElec2.png);
+    background-repeat: no-repeat;
+}
+
+#Incr {
+    position: absolute;
+    top: 2px;
+    left: 688px;
+    width: 354px;
+    height: 159px;
+    background-image: url(../img/38.Incr2.png);
+    background-repeat: no-repeat;
+}
+#Incr #jarumLog {
+    position: absolute;
+    top: 32px;
+    left: 45px;
+    width: 94px;
+    height: 94px;
+    background-image: url(../img/108.JarumCabin1.png);
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+}
+
+#Incr #jarumLog2 {
+    position: absolute;
+    top: 21px;
+    left: 32px;
+    width: 120px;
+    height: 120px;
+    background-image: url(../img/108.JarumCabin1.2.png);
+    background-repeat: no-repeat;
+
+    background-position-x: center;
+    background-position-y: bottom;
+    
+    border-radius: 50%;
+
+}
+#Incr #incrFault{
+    position: absolute;
+    top: 59px;
+    left: 154px;
+    width: 28px;
+    height: 80px;
+
+
+    border-radius: 3px ;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #111;
+
+    background: linear-gradient(180deg, #999, #777, #999);
+
+    color: #777;
+}
+#Incr #incrFault.on{
+    color: #f00;
+}
+#Incr #incrFault span{
+    position: absolute; 
+    top: 50%; left: 50%; 
+    transform: translate(-50%, -50%);
+    text-align: center;
+
+    font-size: 12px;
+    font-weight: bold;
+    writing-mode: vertical-rl;
+    display: inline-block;
+
+    user-select: none;
+    text-orientation: upright;
+}
+
+#Compass {
+    position: absolute;
+    top: 161px;
+    left: 433px;
+    width: 214px;
+    height: 176px;
+    background-image: url(../img/46.Compas2.png);
+    background-repeat: no-repeat;
+}
+
+
+#Compass #innerCompass{
+    position: absolute;
+
+    top: 53px;
+
+    left: 40px;
+
+
+    height: 63px;
+    width: 133px;
+
+    border-radius: 11px;
+
+    background-color: #333;
+    box-shadow: inset 0 0 10px #000;
+    border: 1px solid #999;
+
+}
+#Compass #innerCompass #innerCompassLine{
+    position: absolute;
+
+    left: 50%;
+    width: 1px;
+    height: 100%;
+
+    background-color: #fff;
+    
+
+}
+
+
+.main_ruler{
+    position: absolute;
+
+    top: 15px;
+    bottom: 15px;
+    left: 0;
+}
+
+.ruler-bit{
+
+    position: absolute;
+    
+    top: 0px;
+    bottom: 0px;
+
+    width: 14px;
+
+    text-align: center;
+    color: #fff;
+    font-size: 11px;
+}
+
+.ruler-bit .strip{
+    position: absolute;
+
+
+    
+    bottom: 0px;
+    width: 1px;
+    left: 50%;
+
+    background-color: #fff;
+}
+
+#FeatherSys{
+    position: absolute;
+    top: 433px;
+    left: 180px;
+    width: 297px;
+    height: 205px;
+    background-image: url(../img/40.FeatherSys2.png);
+    background-repeat: no-repeat;
+}
+
+#BoxUp {
+    position: absolute;
+    top: 430px;
+    left: 474px;
+    width: 344px;
+    height: 125px;
+    background-image: url(../img/41.BoxUp_2.png);
+    background-repeat: no-repeat;
+}
+
+#BoxDown .txtIndikator,
+#BoxUp .txtIndikator{
+    position: absolute;
+
+    font-size: 11px;
+    color: #000;
+
+    font-weight: bold;
+}
+#BoxDown .txtIndikator.on,
+#BoxUp .txtIndikator.on{
+    color: #00FF00;
+}
+
+#Course_Hdg {
+    position: absolute;
+    top: 514px;
+    left: 245px;
+    width: 608px;
+    height: 172px;
+    background-image: url(../img/5.Center_Instrument_Panel/1.Course_Hdg.png);
+    background-repeat: no-repeat;
+}
+
+/*
+#IndicatorTorque1{
+    position: absolute;
+    top: 739px;
+    left: 34px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/52.IndicatorTorque.png);
+    background-repeat: no-repeat;
+}
+#IndicatorTorque1 #jarumTorque1{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 135px;
+    height: 135px;
+
+    border-radius: 67.5px;
+
+    background-image: url(../img/76.JarumTorquedll.png);
+    background-repeat: no-repeat;
+}
+
+
+#IndicatorTorque2{
+    position: absolute;
+    top: 739px;
+    left: 185px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/52.IndicatorTorque.png);
+    background-repeat: no-repeat;
+}
+#IndicatorTorque2 #jarumTorque2{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 135px;
+    height: 135px;
+
+    border-radius: 67.5px;
+
+    background-image: url(../img/76.JarumTorquedll.png);
+    background-repeat: no-repeat;
+}
+
+
+#IndicatorITT1{
+    position: absolute;
+    top: 887px;
+    left: 34px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/53.IndicatorITT.png);
+    background-repeat: no-repeat;
+}
+#IndicatorITT1 #jarumITT1{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 135px;
+    height: 135px;
+
+    border-radius: 67.5px;
+
+    background-image: url(../img/76.JarumTorquedll.png);
+    background-repeat: no-repeat;
+}
+
+#IndicatorITT2{
+    position: absolute;
+    top: 887px;
+    left: 185px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/53.IndicatorITT.png);
+    background-repeat: no-repeat;
+}
+#IndicatorITT2 #jarumITT2{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 135px;
+    height: 135px;
+
+    border-radius: 67.5px;
+
+    background-image: url(../img/76.JarumTorquedll.png);
+    background-repeat: no-repeat;
+}
+
+#IndicatorNP1{
+    position: absolute;
+    top: 1035px;
+    left: 34px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/54.IndicatorNP.png);
+    background-repeat: no-repeat;
+}
+#IndicatorNP1 #jarumNP1{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 135px;
+    height: 135px;
+
+    border-radius: 67.5px;
+
+    background-image: url(../img/76.JarumTorquedll.png);
+    background-repeat: no-repeat;
+}
+
+#IndicatorNP2{
+    position: absolute;
+    top: 1035px;
+    left: 185px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/54.IndicatorNP.png);
+    background-repeat: no-repeat;
+}
+#IndicatorNP2 #jarumNP2{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 135px;
+    height: 135px;
+
+    border-radius: 67.5px;
+
+    background-image: url(../img/76.JarumTorquedll.png);
+    background-repeat: no-repeat;
+}
+
+#IndicatorNG1{
+    position: absolute;
+    top: 1183px;
+    left: 34px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/55.IndicatorNG.png);
+    background-repeat: no-repeat;
+}
+#IndicatorNG1 #jarumNG1{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 135px;
+    height: 135px;
+
+    border-radius: 67.5px;
+
+    background-image: url(../img/76.JarumTorquedll.png);
+    background-repeat: no-repeat;
+}
+
+
+#IndicatorNG2{
+    position: absolute;
+    top: 1183px;
+    left: 185px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/55.IndicatorNG.png);
+    background-repeat: no-repeat;
+}
+#IndicatorNG2 #jarumNG2{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 135px;
+    height: 135px;
+
+    border-radius: 67.5px;
+
+    background-image: url(../img/76.JarumTorquedll.png);
+    background-repeat: no-repeat;
+}
+
+#IndicatorFF1{
+    position: absolute;
+    top: 1331px;
+    left: 34px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/56.IndicatorFF.png);
+    background-repeat: no-repeat;
+}
+#IndicatorFF1 #jarumFF1{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 135px;
+    height: 135px;
+
+    border-radius: 67.5px;
+
+    background-image: url(../img/75.JarumFuelUsed.png);
+    background-repeat: no-repeat;
+}
+
+#IndicatorFF2{
+    position: absolute;
+    top: 1331px;
+    left: 185px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/56.IndicatorFF.png);
+    background-repeat: no-repeat;
+}
+#IndicatorFF2 #jarumFF2{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 135px;
+    height: 135px;
+
+    border-radius: 67.5px;
+
+    background-image: url(../img/75.JarumFuelUsed.png);
+    background-repeat: no-repeat;
+}
+
+
+#IndicatorPropOil1{
+    position: absolute;
+    top: 739px;
+    left: 592px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/58.IndicatorPropOil.png);
+    background-repeat: no-repeat;
+}
+#IndicatorPropOil1 #jarumPropOilC1{
+    position: absolute;
+    top: 34px;
+    left: 27px;
+    width: 64px;
+    height: 64px;
+
+    border-radius: 32px;
+
+    background-image: url(../img/77.JarumPropOilC.png);
+    background-repeat: no-repeat;
+}
+
+#IndicatorPropOil1 #jarumPropOilPSI1{
+    position: absolute;
+    top: 34px;
+    left: 43px;
+    width: 64px;
+    height: 64px;
+
+    border-radius: 32px;
+
+    background-image: url(../img/78.JarumPropOilPSI.png);
+    background-repeat: no-repeat;
+}
+
+#IndicatorPropOil2{
+    position: absolute;
+    top: 739px;
+    left: 743px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/58.IndicatorPropOil.png);
+    background-repeat: no-repeat;
+}
+#IndicatorPropOil2 #jarumPropOilC2{
+    position: absolute;
+    top: 34px;
+    left: 27px;
+    width: 64px;
+    height: 64px;
+
+    border-radius: 32px;
+
+    background-image: url(../img/77.JarumPropOilC.png);
+    background-repeat: no-repeat;
+}
+#IndicatorPropOil2 #jarumPropOilPSI2{
+    position: absolute;
+    top: 34px;
+    left: 43px;
+    width: 64px;
+    height: 64px;
+
+    border-radius: 32px;
+
+    background-image: url(../img/78.JarumPropOilPSI.png);
+    background-repeat: no-repeat;
+}
+
+
+#IndicatorEngOil1{
+    position: absolute;
+    top: 887px;
+    left: 592px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/59.IndicatorEngOil.png);
+    background-repeat: no-repeat;
+}
+#IndicatorEngOil1 #jarumEngOilC1{
+    position: absolute;
+    top: 34px;
+    left: 27px;
+    width: 64px;
+    height: 64px;
+
+    border-radius: 32px;
+
+    background-image: url(../img/77.JarumPropOilC.png);
+    background-repeat: no-repeat;
+}
+#IndicatorEngOil1 #jarumEngOilPSI1{
+    position: absolute;
+    top: 34px;
+    left: 43px;
+    width: 64px;
+    height: 64px;
+
+    border-radius: 32px;
+
+    background-image: url(../img/78.JarumPropOilPSI.png);
+    background-repeat: no-repeat;
+}
+
+#IndicatorEngOil2{
+    position: absolute;
+    top: 887px;
+    left: 743px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/59.IndicatorEngOil.png);
+    background-repeat: no-repeat;
+}
+#IndicatorEngOil2 #jarumEngOilC2{
+    position: absolute;
+    top: 34px;
+    left: 27px;
+    width: 64px;
+    height: 64px;
+
+    border-radius: 32px;
+
+    background-image: url(../img/77.JarumPropOilC.png);
+    background-repeat: no-repeat;
+}
+#IndicatorEngOil2 #jarumEngOilPSI2{
+    position: absolute;
+    top: 34px;
+    left: 43px;
+    width: 64px;
+    height: 64px;
+
+    border-radius: 32px;
+
+    background-image: url(../img/78.JarumPropOilPSI.png);
+    background-repeat: no-repeat;
+}
+*/
+
+#IndicatorTemp1{
+    position: absolute;
+    top: 1035px;
+    left: 340px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/57.IndicatorFuelTemp.png);
+    background-repeat: no-repeat;
+}
+#IndicatorTemp1 #jarumTemp1{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 135px;
+    height: 135px;
+
+    border-radius: 67.5px;
+
+    background-image: url(../img/76.JarumTorquedll.png);
+    background-repeat: no-repeat;
+}
+
+#IndicatorTemp2{
+    position: absolute;
+    top: 1035px;
+    left: 490px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/51.IndicatorTemp.png);
+    background-repeat: no-repeat;
+}
+#IndicatorTemp2 #jarumTemp2{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 135px;
+    height: 135px;
+
+    border-radius: 67.5px;
+
+    background-image: url(../img/76.JarumTorquedll.png);
+    background-repeat: no-repeat;
+}
+
+#IndicatorBoxMS{
+    position: absolute;
+    top: 818px;
+    left: 332px;
+    width: 248px;
+    height: 207px;
+    background-image: url(../img/44.IndicatorMS_2.png);
+    background-repeat: no-repeat;
+}
+
+#IndicatorNoseUpElev{
+    position: absolute;
+    top: 739px;
+    left: 900px;
+    width: 135px;
+    height: 252px;
+    background-image: url(../img/45.IndicatorBoxMS.png);
+    background-repeat: no-repeat;
+}
+
+#IndicatorNoseUpElev #jarumNoseUpElev1{
+    position: absolute;
+    top: 63px;
+    left: 27px;
+    width: 29px;
+    height: 29px;
+    background-image: url(../img/104.JarumNoseUpElev.png);
+    background-repeat: no-repeat;
+}
+#IndicatorNoseUpElev #jarumNoseUpElev2{
+    position: absolute;
+    top: 136px;
+    left: 31px;
+    width: 29px;
+    height: 29px;
+    background-image: url(../img/104.JarumNoseUpElev.png);
+    background-repeat: no-repeat;
+}
+#IndicatorNoseUpElev #jarumNoseUpElev3{
+    position: absolute;
+    top: 169px;
+    left: 29px;
+    width: 40px;
+    height: 40px;
+    background-image: url(../img/105.JarumNoseUpElev2.png);
+    background-repeat: no-repeat;
+}
+#IndicatorNoseUpElev #jarumNoseUpElev4{
+    position: absolute;
+    top: 95px;
+    left: 83px;
+    width: 20px;
+    height: 7px;
+    background-image: url(../img/106.JarumNoseUpElev3.png);
+    background-repeat: no-repeat;
+}
+#IndicatorNoseUpElev #jarumNoseUpElev5{
+    position: absolute;
+    top: 95px;
+    left: 98px;
+    width: 20px;
+    height: 7px;
+    background-image: url(../img/107.JarumNoseUpElev4.png);
+    background-repeat: no-repeat;
+}
+
+
+#Horm{
+    position: absolute;
+    top: 724.5px;
+    left: 944.5px;
+    width: 117px;
+    height: 105px;
+    background-image: url(../img/5.Center_Instrument_Panel/14.HF_HFM.png);
+    background-repeat: no-repeat;
+}
+
+#Iff{
+    position: absolute;
+    top: 888px;
+    left: 790px;
+    width: 189px;
+    height: 102px;
+    background-image: url(../img/5.Center_Instrument_Panel/12.IFF_Emer.png);
+    background-repeat: no-repeat;
+}
+
+
+
+#Flaps{
+    position: absolute;
+    top: 724px;
+    left: 785px;
+    width: 155px;
+    height: 140px;
+    background-image: url(../img/47.Flaps.png);
+    background-repeat: no-repeat;
+}
+/*
+#Flaps #ovspWFlaps{
+    
+    position: absolute;
+
+    width: 70px;
+    height: 40px;
+
+    border-radius: 3px ;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #111;
+
+    background: linear-gradient(180deg, #999, #777, #999);
+    color: #777;
+   
+}
+ */
+
+ 
+#Flaps #ovspWFlaps.on{
+    color: red;
+    text-shadow: 2px 2px 6px red;
+}
+
+#Flaps #ovspWFlaps span{
+    position: absolute; 
+    top: 50%; left: 50%; 
+    transform: translate(-50%, -50%);
+    text-align: center;
+
+    font-size: 9px;
+}
+
+#ExtDoors{
+    position: absolute;
+    top: 1224px;
+    left: 43px;
+    width: 135px;
+    height: 250px;
+    background-image: url(../img/48.ExtDoors.png);
+    background-repeat: no-repeat;
+}
+
+#UpDown{
+    position: absolute;
+    top: 1224px;
+    left: 626px;
+    width: 130px;
+    height: 250px;
+    background-image: url(../img/49.UpDown.png);
+    background-repeat: no-repeat;
+    background-position: bottom;
+
+    overflow: visible;
+}
+
+#FlapIndicator{
+    position: absolute;
+    top: 707px;
+    left: 626px;
+    width: 135px;
+    height: 135px;
+    background-image: url(../img/50.FlapIndicator.png);
+    background-repeat: no-repeat;
+}
+
+#FlapIndicator #jarumFlap{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 135px;
+    height: 135px;
+
+    border-radius: 67.5px;
+
+    background-image: url(../img/76.JarumTorquedll.png);
+    background-repeat: no-repeat;
+}
+/*
+#Kosong1{
+    position: absolute;
+    top: 1400px;
+    left: 0px;
+    width: 403px;
+    height: 78px;
+    background-image: url(../img/60.Kosong1_2.png);
+    background-repeat: no-repeat;
+}*/
+
+#Collins1{
+    position: absolute;
+    top: 1478px;
+    left: 0px;
+    width: 403px;
+    height: 205px;
+    background-image: url(../img/61.Collins1_2.png);
+    background-repeat: no-repeat;
+}
+
+#ChanFreq1{
+    position: absolute;
+    top: 1683px;
+    left: 0px;
+    width: 403px;
+    height: 236px;
+    background-image: url(../img/62.ChanFreq_2.png);
+    background-repeat: no-repeat;
+}
+
+#Kosong2{
+    position: absolute;
+    top: 1478px;
+    left: 403px;
+    width: 274px;
+    height: 179px;
+    background-image: url(../img/63.Kosong2_3.png);
+    background-repeat: no-repeat;
+}
+
+#Kosong3{
+    position: absolute;
+    top: 1641px;
+    left: 403px;
+    width: 274px;
+    height: 184px;
+    background-image: url(../img/64.Kosong3_2.png);
+    background-repeat: no-repeat;
+}
+
+#Kosong4{
+    position: absolute;
+    top: 1825px;
+    left: 403px;
+    width: 274px;
+    height: 95px;
+    background-image: url(../img/65.Kosong4_2.png);
+    background-repeat: no-repeat;
+}
+/*
+#Kosong5{
+    position: absolute;
+    top: 1400px;
+    left: 677px;
+    width: 403px;
+    height: 78px;
+    background-image: url(../img/66.Kosong5_2.png);
+    background-repeat: no-repeat;
+}
+*/
+#Collins2{
+    position: absolute;
+    top: 1478px;
+    left: 677px;
+    width: 403px;
+    height: 205px;
+    background-image: url(../img/67.Collins2_2.png);
+    background-repeat: no-repeat;
+}
+
+#ChanFreq2{
+    position: absolute;
+    top: 1683px;
+    left: 677px;
+    width: 403px;
+    height: 236px;
+    background-image: url(../img/68.ChanFreq2_2.png);
+    background-repeat: no-repeat;
+}
+
+#ISD{
+    position: absolute;
+    top: 1195px;
+    left: 346px;
+    width: 367px;
+    height: 289px;
+    background-image: url(../img/149.ISD.png);
+    background-repeat: no-repeat;
+}
+
+
+
+
+#digitITT1,
+#digitITT2,
+#digitNP1,
+#digitNP2,
+#digitFF1,
+#digitFF2{
+    bottom: 30px;
+}
+
+#digitNG1,
+#digitNG2{
+    bottom: 22px;
+}
+
+#digitITT1,
+#digitITT2,
+#digitNP1,
+#digitNP2,
+#digitNG1,
+#digitNG2,
+#digitFF1,
+#digitFF2{
+    position: absolute;
+    font-size: 14px;
+    left: 10px;
+    right: 10px;
+    height: 20px;
+    color: silver;
+}
+
+#digitITT1 span,
+#digitITT2 span,
+#digitNP1 span,
+#digitNP2 span,
+#digitNG1 span,
+#digitNG2 span,
+#digitFF1 span,
+#digitFF2 span{
+    font-family: "seven-7-font" !important;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+
+#ExtDoors #ExtDoorsTest{
+
+    position:absolute;
+    top: 18px;
+    width: 50px;
+    right: 10px;
+    height: 30px;
+}
+
+#ExtDoors #extDorLamp{
+    position:absolute;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+
+    background:url("../img/extDoorAll.png") center center;
+    background-position: 0  0;
+
+    
+}
+
+#ExtDoors #extDorLamp.on{
+    background-position: -100%  0;
+}
+
+
+#ExtDoors #extDorLamp.off{
+    background-position: 0  0;
+}
+
+#gUpDownBg{
+    position: absolute;
+
+    top: 100px;
+    bottom: 30px;
+
+    left: 50px;
+
+    right: 50px;
+
+    border:1px solid #000;
+    border-radius: 25px;
+
+    background-color: #333;
+    box-shadow: inset 0 0 10px #000;
+}
+
+#gUpDownBtn{
+    position: absolute;
+
+    top: 160px;
+    height: 80px;
+
+    left: 40px;
+
+    right: 40px;
+    border:1px solid #ff0000;
+
+    border-radius: 10px;
+    background: linear-gradient(180deg, #ff8080, #ff0000, #ff8080);
+}
+
+#gLamp1,
+#gLamp2,
+#gLamp3{
+    position: absolute;
+
+    height: 42px;
+    width: 43px;
+
+    border: 1px solid #333;
+    border-radius: 5px;
+
+    background: linear-gradient(180deg, #666, #888, #666);
+}
+
+#gLamp1{
+    top: -43px;
+    left: 43px;
+}
+#gLamp2,
+#gLamp3{
+    top: -1px;
+}
+#gLamp3{
+    left: 92px;
+}
+#gLamp2{
+    left: -5px;
+}
+
+#gLamp1 div,
+#gLamp2 div,
+#gLamp3 div{
+    position: absolute;
+    top:10px;
+    bottom: 10px;
+    left: 5px;
+    right: 5px;
+    border: 1px solid #333;
+    border-radius: 3px;
+
+    background: #00FF00;
+    box-shadow: 0 0 10px #00FF00;
+}
+
+#gLamp1.preUp div,
+#gLamp2.preUp div,
+#gLamp3.preUp div{
+    background: repeating-linear-gradient(
+        45deg,
+        #fff,
+        #fff 4px,
+        #777 4px,
+        #777 8px
+        );
+
+        box-shadow: 0 0 10px #fff;
+}
+#gLamp1.up div,
+#gLamp2.up div,
+#gLamp3.up div{
+    color: #fff;
+    font-size: 10px !important;
+    background-color: #333;
+    box-shadow: 0 0 10px #fff;
+}
+
+#gLamp1.preDown div,
+#gLamp2.preDown div,
+#gLamp3.preDown div{
+    background: #ff0000;
+    box-shadow: 0 0 10px #ff0000;
+}
+
+#gLamp1.down div,
+#gLamp2.down div,
+#gLamp3.down div{
+    background: #00FF00;
+    box-shadow: 0 0 10px #00FF00;
+}
+
+#IndicatorTorque1,
+#IndicatorTorque2,
+#IndicatorITT1,
+#IndicatorITT2,
+#IndicatorNP1,
+#IndicatorNP2,
+#IndicatorNG1,
+#IndicatorNG2,
+#IndicatorFF1,
+#IndicatorFF2,
+#IndicatorPropOil1,
+#IndicatorPropOil2,
+#IndicatorEngOil1,
+#IndicatorEngOil2,
+#IndicatorTemp1,
+#IndicatorTemp2,
+#IndicatorBoxMS,
+#IndicatorNoseUpElev,
+#FlapIndicator{
+    filter: drop-shadow(0px 0px 2px #000);
+}
+
+#incrUpDown-tock-down,
+#incrUpDown-tock-up{
+    position: absolute;
+    left: 265px;
+
+    width: 50px;
+    height: 23px;
+
+    
+}
+
+#incrUpDown-tock-up{
+    top: 6px;
+}
+
+#incrUpDown-tock-down{
+    top: 29px;
+}
+
+
+#incrUpDown{
+    position: absolute;
+
+    left: 270px;
+    top: 6px;
+
+    width: 22px;
+    height: 46px;
+
+    border-radius: 11px;
+
+    background-color: #333;
+    box-shadow: inset 0 0 10px #000;
+    border: 1px solid #999;
+ 
+}
+
+#incrUpDown #incrUpDownBtn{
+    position: absolute;
+
+    left: 0px;
+    /*top: 24px;*/
+
+    top:12px;
+
+    width: 20px;
+    height: 20px;
+
+    border-radius: 50%;
+
+    border: 1px solid #111;
+    background: linear-gradient(180deg, #ff8080, #ff0000, #ff8080);
+}

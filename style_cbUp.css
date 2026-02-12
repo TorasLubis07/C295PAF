@@ -1,0 +1,109 @@
+body{
+
+    user-select: none;
+    background-image: url(../img/bg222.png);
+}
+
+
+#LogoAurora {
+    position: absolute;
+    top: 124px;
+    left: 728px;
+    width: 476px;
+    height: 268px;
+    background-image: url(../img/137.LogoSimulator2.png);
+    background-repeat: no-repeat;
+}
+
+#LHMisc {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 545px;
+    height: 475px;
+    background-image: url(../img/91.LHMisc_2.trs.png);
+    background-repeat: no-repeat;
+}
+
+#RHMisc {
+    position: absolute;
+    top: 0px;
+    left: 1374px;
+    width: 545px;
+    height: 475px;
+    background-image: url(../img/92.RHMisc_2.trs.png);
+    background-repeat: no-repeat;
+}
+
+#Avionics1 {
+    position: absolute;
+    top: 480px;
+    left: 0px;
+    width: 384px;
+    height: 600px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+    
+    background-image: url(../img/93.Av1_2.trs.png);
+    background-repeat: no-repeat;
+}
+
+#Batt1 {
+    position: absolute;
+    top: 480px;
+    left: 384px;
+    width: 384px;
+    height: 600px;
+
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+
+    background-image: url(../img/94.Bat1_2.trs.png);
+    background-repeat: no-repeat;
+}
+
+#Misc{
+    position: absolute;
+    top: 480px;
+    left: 768px;
+    width: 384px;
+    height: 600px;
+
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+
+    background-image: url(../img/95.Misc_2.trs.png);
+    background-repeat: no-repeat;
+}
+
+#Batt2 {
+    position: absolute;
+    top: 480px;
+    left: 1152px;
+    width: 384px;
+    height:600px;
+
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+
+    background-image: url(../img/96.Bat2_2.trs.png);
+    background-repeat: no-repeat;
+}
+
+#Avionics2{
+    position: absolute;
+    top: 480px;
+    left: 1536px;
+    width: 384px;
+    height: 600px;
+    
+    outline: 1px solid #000;
+    outline-offset: -2px;
+
+    background-image: url(../img/97.Av2_2.trs.png);
+    background-repeat: no-repeat;
+}

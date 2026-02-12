@@ -1,0 +1,75 @@
+body{
+
+    
+    background-image: url(../img/109.BGLeftSide_2.png);
+    background-repeat: no-repeat;
+}
+
+/*
+div{
+    border:  1px dashed #f00;
+}
+*/
+div{
+    overflow: hidden;
+}
+
+#Collins1{
+    position: absolute;
+    top: 500px;
+    left: 0px;
+    width: 477px;
+    height: 243px;
+    background-image: url(../img/Monitor1/1.Collins_Left.png);
+    background-repeat: no-repeat;
+}
+
+#ChanFreq1{
+    position: absolute;
+    top: 743px;
+    left: 0px;
+    width: 477px;
+    height: 280px;
+    background-image: url(../img/Monitor1/2.ChanFreqLeft.png);
+    background-repeat: no-repeat;
+}
+
+#Kosong1{
+    position: absolute;
+    top: 500px;
+    left: 477px;
+    width: 325px;
+    height: 243px;
+    background-image: url(../img/Monitor1/3.Kosong1.png);
+    background-repeat: no-repeat;
+}
+
+#Kosong2{
+    position: absolute;
+    top: 743px;
+    left: 477px;
+    width: 325px;
+    height: 280px;
+    background-image: url(../img/Monitor1/4.Kosong2.png);
+    background-repeat: no-repeat;
+}
+
+#Collins2{
+    position: absolute;
+    top: 500px;
+    left: 802px;
+    width: 477px;
+    height: 243px;
+    background-image: url(../img/Monitor1/5.Collins_Right.png);
+    background-repeat: no-repeat;
+}
+
+#ChanFreq2{
+    position: absolute;
+    top: 743px;
+    left: 802px;
+    width: 477px;
+    height: 280px;
+    background-image: url(../img/Monitor1/6.ChanFreqRight.png);
+    background-repeat: no-repeat;
+}

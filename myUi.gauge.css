@@ -1,0 +1,155 @@
+.jarumFf,
+.jarumNg,
+.jarumNp,
+.jarumItt,
+.jarumTorque,
+.jarumPropOil,
+.jarumEngOil {
+    position: absolute;
+    height: 135px;
+    width: 135px;
+}
+
+.jarumTorque {
+    background: url(../img/52.IndicatorTorque.png) center center no-repeat;
+}
+
+.jarumItt {
+    background: url(../img/53.IndicatorITT.png) center center no-repeat;
+}
+
+.jarumNp {
+    background: url(../img/54.IndicatorNP.png) center center no-repeat;
+}
+
+.jarumNg {
+    background: url(../img/55.IndicatorNG.png) center center no-repeat;
+}
+
+.jarumFf {
+    background: url(../img/56.IndicatorFF.png) center center no-repeat;
+}
+
+
+.jarumPropOil{
+    background: url(../img/58.IndicatorPropOil.png) center center no-repeat;
+}
+.jarumEngOil{
+    background: url(../img/59.IndicatorEngOil.png) center center no-repeat;
+    
+}
+
+.jarumEngOil .jarumTemp,
+.jarumEngOil .jarumPsi,
+.jarumPropOil .jarumTemp,
+.jarumPropOil .jarumPsi{
+    position: absolute;
+
+    width: 64px;
+    height: 64px;
+
+    top: 34px;  
+
+    border-radius: 32px;
+    background-repeat: no-repeat;
+}
+.jarumEngOil .jarumTemp,
+.jarumPropOil .jarumTemp{
+    left: 27px;
+    background-image: url(../img/77.JarumPropOilC.png);
+}
+.jarumEngOil .jarumPsi,
+.jarumPropOil .jarumPsi{
+    left: 43px;
+    background-image: url(../img/78.JarumPropOilPSI.png);
+}
+
+
+
+
+
+
+.jarumTorque .jarum {
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+
+    background: url(../img/76.JarumTorquedll.png) center center no-repeat;
+    border-radius: 50%;
+}
+
+.jarumFf .jarum,
+.jarumFf .digital,
+.jarumNg .jarum,
+.jarumNg .digital,
+.jarumNp .jarum,
+.jarumNp .digital,
+.jarumItt .jarum,
+.jarumItt .digital {
+    position: absolute;
+
+    left: 0px;
+    right: 0px;
+
+    
+}
+
+.jarumFf .jarum,
+.jarumNg .jarum,
+.jarumNp .jarum,
+.jarumItt .jarum {
+    top: 0px;
+    bottom: 0px;
+    border-radius: 50%;
+}
+
+.jarumNg .jarum,
+.jarumNp .jarum,
+.jarumItt .jarum {
+    background: url(../img/76.JarumTorquedll.png) center center no-repeat;
+}
+
+.jarumFf .jarum {
+    background: url(../img/75.JarumFuelUsed.png) center center no-repeat;
+}
+
+.jarumFf .digital,
+.jarumNg .digital,
+.jarumNp .digital,
+.jarumItt .digital {
+
+    text-align: center;
+    color: #ddd;
+    font-size: 18px;
+    font-family: "seven-7-font";
+}
+
+.jarumNp .digital,
+.jarumItt .digital {
+    top: 84px;
+}
+
+.jarumNg .digital {
+    top: 93px;
+}
+
+.jarumFf .digital {
+    top: 85px;
+}
+
+
+.jarumFf .reset{
+    position: absolute;
+    bottom:  3px;
+
+    left: 58px;
+
+    width: 19px;
+    height: 19px;
+
+    border-radius: 50%;
+    background: linear-gradient(180deg, #666, #888, #666);
+    border: 1px solid #222;
+}

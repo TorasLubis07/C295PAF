@@ -1,0 +1,1108 @@
+@font-face {
+    font-family: 'roboto-regular';
+    src: url('../fonts/Roboto-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'instruction';
+    src: url('../fonts/Instruction.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'f25bp';
+    src: url('../fonts/F25_Bank_Printer.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'seven-14-font';
+    src: url('../DSEG14-Modern/DSEG14Modern-Bold.woff');
+}
+
+
+@font-face {
+    font-family: 'seven-7-font';
+    src: url('../DSEG7-Modern/DSEG7Modern-Bold.ttf') format('truetype');
+}
+
+*{
+    font-family: "roboto-regular";
+}
+
+html{
+    touch-action: none;
+}
+
+/*
+div{
+    box-shadow:inset 0px 0px 5px blue;
+}
+*/
+
+.btn{
+    font-size: 10px;
+    color: #666;
+    border: 1px solid #333;
+    border-radius: 5px;
+    background: linear-gradient(180deg, #666, #888, #666);
+}
+
+.btn.press {
+    box-shadow: inset 0 0 20px #333;
+    background: #777;
+}
+.btn .on,
+.btn.on{
+    color: #fff; 
+    text-shadow: 0 0 5px #fff;
+}
+
+.ts3{
+    background: url(../img/sw-tiga-titik-50x50.png) no-repeat;
+}
+.ts2{
+    background: url(../img/sw2-50x50.png) no-repeat;
+}
+.ts .mainTs,
+.ts{
+    background: url(../img/sw-50x50.png) no-repeat;
+
+}
+.ts3.up,
+.ts2.left,
+.ts.left{
+    background-position: -0px;
+}
+.ts3.down,
+.ts2.right,
+.ts.right{
+    background-position: -50px;
+}
+.ts2.mid,
+.ts.mid{
+    background-position: -100px;
+}
+.ts2.up,
+.ts.up{
+    background-position: -150px;
+}
+.ts2.down,
+.ts.down{
+    background-position: -200px;
+}
+
+
+.ts.tsCvBg{
+    background: linear-gradient(180deg, #444, #333, #444);
+    border-radius: 10px;
+
+    border:1px solid #222;
+    box-shadow: 0 0 5px #111;
+    /*background-image: url(../img/sw-50x50.png);*/
+}
+.ts .tsCv{
+    background: linear-gradient(180deg, #ff8080, #ff0000, #ff8080);
+    border-radius: 10px;
+}
+.ts .tsCv.open{
+    height: 10px !important;
+    border-bottom-left-radius : 0px;
+    border-bottom-right-radius : 0px;
+    background: linear-gradient(180deg, #ff8080, #ff0000, #ff0000);
+}
+.ts .tsCvAccL.open,
+.ts .tsCvAccR.open{
+    background: linear-gradient(180deg, #ff0000, #ff0000, #ff8080);
+
+    border-bottom-left-radius : 5px;
+    border-bottom-right-radius : 5px;
+    display: none;
+}
+.ts .tsCvAccL.open,
+.ts .tsCvAccR.open{
+    display: block;
+}
+
+.ts .mainTs{
+    /*background : url(../img/sw-50x50.png);*/
+    background-position: -200px;
+}
+.ts .mainTs.up{
+    background-position: -150px;
+}
+
+.knob {
+    color: #fff;
+    font-size: 10px;
+}
+.knob .bg{
+    box-shadow: 1px 0px 10px #000 ;
+}
+.knob .bg2{
+    box-shadow: 1px 0px 5px #000 ;
+}
+.knob .bg,
+.knob .bg2,
+.knob .bg3{
+    background: linear-gradient(180deg, #999, #bbb, #999); 
+}
+.knob .bg,
+.knob .bg2{
+    border: 1px solid #000;
+}
+.knob .bg3{
+    border: 2px dashed #666;
+}
+.knob .bg2 div,
+.knob .bg3 div{
+    border: 1px solid #333;
+    background-color: #fff;
+}
+
+.cwp{
+    position: absolute;
+
+    width: 80px;
+    height: 28px;
+    font-size: 8px;
+
+    border-radius: 3px ;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #111;
+
+    font-weight: bold;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    
+    background: linear-gradient(180deg, #999, #777, #999);
+
+    color: #111;
+}
+.cwp.glowRed.on{
+    background: linear-gradient(180deg, #ff8080, #ff6666, #ff8080);
+}
+.cwp.glowYellow.on{
+    background: linear-gradient(180deg, #ffbf80, #ffb366, #ffbf80);
+}
+.cwp.glowRed.on.dim{
+    background: linear-gradient(180deg, #cc0000, #aa0000, #cc0000);
+}
+.cwp.glowYellow.on.dim{
+    background: linear-gradient(180deg, #ff8000, #c06000, #ff8000);
+}
+.cwp.glowRed.off{
+    background: linear-gradient(180deg, #800000, #660000, #800000);
+}
+.cwp.glowYellow.off{
+    background: linear-gradient(180deg, #804000, #663300, #804000);
+}
+
+.cwp.glowRed.on.test,
+.cwp.glowRed.off.test{
+    background: linear-gradient(180deg, #ff8080, #ff6666, #ff8080);
+}
+
+.cwp.glowYellow.on.test,
+.cwp.glowYellow.off.test{
+    background: linear-gradient(180deg, #ffbf80, #ffb366, #ffbf80);
+}
+
+
+.cwp.glowRed.on.test.dim,
+.cwp.glowRed.off.test.dim{
+    background: linear-gradient(180deg, #cc0000, #aa0000, #cc0000);
+}
+
+.cwp.glowYellow.on.test.dim,
+.cwp.glowYellow.off.test.dim{
+    background: linear-gradient(180deg, #ff8000, #c06000, #ff8000);
+}
+
+
+
+
+.cb .btn{
+    color: #ccc;
+    border-radius: 50%;
+    background: linear-gradient(180deg, #222, #444, #222);
+    border: 1px solid #444;
+    box-shadow: inset 0 0 5px #000;
+}
+.cb .btn.off{
+    color: #fff;
+    border: 1px solid #fff;
+    box-shadow:0 0 5px #000;
+    background: linear-gradient(180deg, #444, #222, #444);
+
+}
+
+.knobXfire .fireCover{
+    border-radius: 20px;
+
+    border: 1px solid #333;
+    
+
+    /*transform: rotate(40deg);*/
+    transform-origin: 25px 110px;
+
+    background-color: #666;
+}
+
+.knobXfire.pull .fireCover{
+    background: linear-gradient(180deg, #aaa, #666, #aaa);
+    box-shadow: 0 0 2px #000;
+}
+
+.knobXfire .fireCover .fTextWhite,
+.knobXfire .fireCover .fText{
+    
+
+   /* font-family: Verdana, Geneva, Tahoma, sans-serif;*/
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px;
+    text-align: center;
+}
+
+.knobXfire .fireCover .fText{
+    color: #999;
+}
+
+.knobXfire.on .fireCover .fText{
+    color: #f00 !important;
+}
+
+.knobXfire .fireCover .fTextWhite{
+    color: white;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.knobXfire .fireCover .fImg{
+    height: 22px;
+    background: url(../img/23.PanahFire.png) no-repeat center;
+}
+
+/*-------------------------------------------------------------------------*/
+
+
+.btnTrimOnYoke{
+    /*background: linear-gradient(180deg, #999, #777, #999);*/
+
+    overflow: hidden;
+    background-color: #222;
+
+    border: 1px solid #111;
+
+    color: #fff;
+    font-size: 8px;
+}
+
+.btnTrimOnYoke .kotak{
+    background-color: #999;
+
+    border-top: 10px solid #666;
+    border-bottom: 10px solid #666;
+
+    border-left: 5px solid #333;
+    border-right: 5px solid #333;
+}
+
+.btnTrimOnYoke .kotak.up{
+    border-top-width : 1px;
+    border-bottom-width : 19px;
+}
+
+.btnTrimOnYoke .kotak.down{
+    border-top-width : 19px;
+    border-bottom-width : 1px;
+}
+
+#yokBtnTrim3,
+#yokBtnTrim4{
+    background: linear-gradient(180deg, #ff8080, #ff0000, #ff8080);
+}
+
+/*-------------------------------------------------------------------------*/
+
+.glowGreenText,
+#hydUtility #buttonHydL .top.on,
+#engineStart #buttonStartL .top.on,
+#engineStart #buttonStartR .top.on,
+#buttonEnableSelect .top.on,
+#AoaIce.on,
+#buttonAprArmFail .top.on,
+#FeatherSys #buttonArmFail .top.on{
+    color: #00FF00;
+    text-shadow: 1px 1px 5px #00FF00;
+}
+
+#engineStart #buttonStartL .bottom.on,
+#engineStart #buttonStartR .bottom.on,
+#buttonDisch1L .bottom.on,
+#buttonDisch2L .bottom.on,
+#buttonDisch1R .bottom.on,
+#buttonDisch2R .bottom.on,
+#missionPower #buttonDC1 .top.on,
+#missionPower #buttonDC2 .top.on,
+#missionPower #buttonAC .top.on,
+#Taws #buttonPullUp.on,
+#buttonAprArmFail .bottom.on,
+#FeatherSys #buttonArmFail .bottom.on{
+    color: #FF0000;
+    text-shadow: 1px 1px 5px #FF0000;
+}
+
+/* #buttonIgnL .bottom.on,
+#buttonIgnR .bottom.on,
+#buttonPump1 .bottom.on,
+#buttonPump2 .bottom.on,
+#buttonACInvertersStby .bottom.on,
+#buttonACInvertersMain .bottom.on,
+#buttonAprLR .top.on,
+#buttonAprLR .bottom.on,
+#missionPower #buttonDC1 .bottom.on,
+#missionPower #buttonDC2 .bottom.on,
+#missionPower #buttonAC .bottom.on,
+#airConditioning #buttonLEngine1 .on,
+#airConditioning #buttonREngine1 .on,
+#airConditioning #buttonLEngine2 .on,
+#airConditioning #buttonREngine2 .on,
+#airConditioning #buttonLEngine3 .on,
+#airConditioning #buttonREngine3 .on,
+#cargoDoor #buttonHydPressBottom .bottom.on,
+#hydUtility #buttonHydR .top.on,
+#hydUtility #buttonHydR .bottom.on,
+#hydraulicSys #buttonPump1 .top.on,
+#hydraulicSys #buttonPump2 .top.on,
+#Fire #buttonDisch1L .top.on,
+#Fire #buttonDisch2L .top.on,
+#Fire #buttonDisch1R .top.on,
+#Fire #buttonDisch2R .top.on,
+#dcPowerGeneration #buttonGpuOn .top.on,
+#airInletAntiIce #buttonIndTestL .top.on,
+#airInletAntiIce #buttonIndTestR .top.on,
+#iceProtection .on, */
+#buttonBite.on,
+#buttonFlapDis .bottom.on,
+#buttonEnableSelect .bottom.on,
+#Betamode1.on,
+#Betamode2.on,
+#Betaunlkd.on,
+#btnTest.on, 
+#btnCncl.on, #btnTerrinhb.on, 
+#btnGpwsinhb.on, #btnFlapovrd.on, 
+#btnAudioinhb.on, #btnPshrOff.on, 
+#btnPshrDsarm.on, #btnOn.on
+/* #Taws #buttonTerrInop .top.on,
+#Taws #buttonGpws.on,
+#Taws #buttonBelowOps .top.on,
+#Taws #buttonBelowOps .bottom.on */
+{
+    color: #FFA500;
+    text-shadow: 1px 1px 5px #FFA500; 
+}
+
+
+#buttonSlewNext,
+#buttonSlewPrev {
+    font-size:32px !important;
+}
+
+
+#cautionBtn.off{
+    color: #000;
+    background: linear-gradient(180deg, #804000, #663300, #804000);
+}
+
+#cautionBtn.on{
+    color: #000;
+    background: linear-gradient(180deg, #ff8000, #e67300, #ff8000);
+}
+
+#warningBtn.off{
+    color: #000;
+    background: linear-gradient(180deg, #800000, #660000, #800000);
+}
+
+#warningBtn.on{
+    color: #000;
+    background: linear-gradient(180deg, #ff0000, #e60000, #ff0000);
+}
+#ApdsentBtn.off{
+    color: #ffffff;
+    background: linear-gradient(180deg, #800000, #660000, #800000);
+}
+
+#ApdsentBtn.on{
+    color: #ffffff;
+    background: linear-gradient(180deg, #ff0000, #e60000, #ff0000);
+}
+
+
+#ovspWFlaps1.off{
+    color: #ffffff;
+    background: linear-gradient(180deg, #804000, #663300, #804000);
+}
+
+#ovspWFlaps1.on{
+    color: #ffffff;
+    background: linear-gradient(180deg, #ff8000, #e67300, #ff8000);
+}
+
+#ovspWFlaps2.off{
+    color: #ffffff;
+    background: linear-gradient(180deg, #804000, #663300, #804000);
+}
+
+#ovspWFlaps2.on{
+    color: #ffffff;
+    background: linear-gradient(180deg, #ff8000, #e67300, #ff8000);
+}
+
+
+
+.blur {
+    filter: blur(10px);
+}
+
+/*--------------------------------------------------------------------------------------------------------------*/
+
+#buttonXfeed .top span,
+#buttonPressR .top span,
+#buttonPressL .top span,
+#buttonGravityR .top span,
+#buttonGravityL .top span{
+    background-image: url("../img/bgStrip.png");
+    background-repeat: repeat-x;
+    background-position: center;
+}
+
+#buttonAPUx .top span,
+#buttonGenBusTie .top span,
+#buttonXfeed .top span,
+#buttonPressR .top span,
+#buttonPressL .top span,
+#buttonGravityR .top span,
+#buttonGravityL .top span{
+    height: 7px;
+    width: 30px;
+
+    border: 1px solid #999;
+}
+
+#buttonGenBusTie .top.on span,
+#buttonXfeed .top.on span,
+#buttonPressR .top.on span,
+#buttonPressL .top.on span,
+#buttonGravityR .top.on span,
+#buttonGravityL .top.on span{
+   background-color: #fff;
+   box-shadow: 0 0 5px #fff;
+}
+
+
+.ilp {
+    color: #666;
+
+    position: absolute;
+
+    display: table;
+
+    border-radius: 5px ;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #333;
+
+    background: linear-gradient(180deg, #666, #888, #666);
+}
+.ilp{
+    width: 30px;
+    height: 30px;
+}
+.ilp .vDiv,
+.ilp .hDiv{
+    position: absolute;
+    border: 1px solid #999;
+}
+.ilp .vDiv.glow,
+.ilp .hDiv.glow{
+    background-color: #fff;
+    box-shadow: 0 0 5px #fff;
+}
+.ilp .hDiv{
+    top: 11px;
+    bottom: 11px;
+    left: 5px;
+    right: 5px;
+}
+.ilp .vDiv{
+    top: 5px;
+    bottom: 5px;
+    left: 11px;
+    right: 11px;
+}
+.ilp .hDiv.gaRing{
+    background: repeating-linear-gradient(
+        45deg,
+        #fff,
+        #fff 3px,
+        #777 3px,
+        #777 6px
+        );
+}
+
+.unknownObj001{
+    background-color: #660000;
+    border: 1px solid #111;
+    box-shadow: 0 0 10px #111;
+}
+
+.caverUnknownObj001{
+    background: linear-gradient(180deg, #ff8080, #ff0000, #ff8080);
+    border: 1px solid #111;
+}
+.caverUnknownObj001 .hhhh{
+    background: linear-gradient(180deg, #ff8080, #ff0000, #ff8080);
+    border: 1px solid #610404;
+    box-shadow: 0 0 10px #610404;
+    border-radius: 5px;
+}
+.caverUnknownObj001.h{
+    transform-origin: 110px 50px;
+}
+.caverUnknownObj001.v{
+    transform-origin:  50px 20px;
+}
+
+.unknownObj001.h,
+.caverUnknownObj001.h{
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.unknownObj001.v,
+.caverUnknownObj001.v{
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+
+
+
+
+.circularTextSpan{
+    font-size: 8px;
+}
+
+
+.pwrPos{
+    width: 250px; height: 30px;
+}
+
+.pwrPosLR,
+.parkPos,
+.flapsPos,
+.featherPos{
+    width: 100px; height: 30px;
+}
+
+.pwrPosLR,
+.parkPos,
+.flapsPos,
+.pwrPos,
+.featherPos{
+    border: 1px dashed #0033cc;
+    color:  #0033cc;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    text-shadow: 2px 2px 6px #fff;
+    box-shadow: 0px 0px 10px 2px #fff;
+
+    background-color: rgba(255, 255, 255, 0.5); 
+        
+    opacity: 0.5;
+
+    border-radius: 10px;
+    white-space: nowrap;
+
+
+}
+.pwrPosLR span,
+.parkPos span,
+.flapsPos span,
+.pwrPos span,
+.featherPos span{
+    user-select: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);text-align: center;
+}
+
+.hideMe{
+    animation: fadeOut 1s forwards;
+    pointer-events: none;
+}
+
+@keyframes fadeOut {
+
+    100% {
+        opacity: 0;
+    }
+}
+
+.showeMe{
+    animation: fadeIn 1s forwards;
+    pointer-events: all;
+}
+
+@keyframes fadeIn {
+
+    100% {
+        opacity: 0.5;
+    }
+}
+
+
+
+.borderBlink{
+    animation: kfBlink 1.5s steps(1) infinite;
+    background-color: #373435 !important;
+    z-index: 999999999999;
+}
+
+@keyframes kfBlink{
+
+    0%{
+        outline: none;
+    }
+    50% {
+        outline: 1px solid;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.unknown02-h-cover {
+    transform-origin: 30px 30px;
+}
+.unknown02-h-cover .u001 {
+    position: absolute;
+
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    height: 59px;
+
+    background-color: red;
+
+    border-top-right-radius: 30px;
+    border-top-left-radius: 30px;
+
+    border-top: 1px solid #111;
+    border-right: 1px solid #111;
+    border-left: 1px solid #111;
+}
+.unknown02-h-cover .u002 {
+    position: absolute;
+
+    top: 60px;
+    left: 0px;
+    width: 29px;
+    height: 30px;
+
+    background-color: red;
+
+    border-left: 1px solid #111;
+}
+.unknown02-h-cover .u004 {
+    position: absolute;
+
+    bottom: 0px;
+    left: 0px;
+    width: 29px;
+    height: 29px;
+
+    background-color: red;
+    border-bottom-left-radius: 30px;
+
+    border-left: 1px solid #111;
+    border-bottom: 1px solid #111;
+}
+.unknown02-h-cover .u005 {
+    position: absolute;
+
+    top: 60px;
+    right: 0px;
+    width: 29px;
+    height: 19px;
+
+    background-color: red;
+
+    border-right: 1px solid #111;
+    border-bottom: 1px solid #111;
+
+    border-bottom-right-radius: 9px;
+}
+.unknown02-h-cover .u006 {
+    position: absolute;
+
+    bottom: 0px;
+    right: 0px;
+    width: 29px;
+    height: 18px;
+
+    background-color: red;
+
+    border-right: 1px solid #111;
+    border-top: 1px solid #111;
+    border-bottom: 1px solid #111;
+
+    border-top-right-radius: 9px;
+    border-bottom-right-radius: 9px;
+}
+.unknown02-h-cover .u007 {
+    position: absolute;
+
+    bottom: 19px;
+    left: 20px;
+    width: 30px;
+    height: 20px;
+
+    border-left: 1px solid #111;
+    border-top: 1px solid #111;
+    border-bottom: 1px solid #111;
+
+    background-color: #333;
+
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+.unknown02-h-cover .u007.swMid {
+    background-image: url(../img/swMid.png);
+    background-repeat: no-repeat;
+    background-position: -6px center;
+
+    background-color: #333;
+}
+.unknown02-h-cover .u008 {
+    position: absolute;
+
+    top: 30px;
+    left: 5px;
+    bottom: 30px;
+    width: 8px;
+
+    background-color: red;
+    border: 1px solid #111;
+
+    border-radius: 4px;
+    box-shadow: 0 0 10px #610404;
+}
+.unknown02-h-base .sw {
+    position: absolute;
+
+    bottom: 5px;
+    left: 5px;
+    height: 50px;
+    width: 50px;
+
+    box-shadow: 0 0 5px #000;
+
+    border-radius: 50px;
+    background-color: #333;
+}
+.unknown02-h-base .sw .swToTop {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 50%;
+}
+.unknown02-h-base .sw .swToDown {
+    position: absolute;
+    top: 50%;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+}
+
+/* ============================================================================ */
+
+.unknown02-v-cover {
+    transform-origin: 90px 30px;
+}
+.unknown02-v-cover .u001 {
+    position: absolute;
+
+    top: 0px;
+    bottom: 0px;
+    right: 0px;
+    width: 59px;
+
+    background-color: red;
+
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+
+    border-top: 1px solid #111;
+    border-right: 1px solid #111;
+    border-bottom: 1px solid #111;
+}
+.unknown02-v-cover .u002 {
+    position: absolute;
+
+    top: 0px;
+    height: 29px;
+    left: 30px;
+    width: 30px;
+
+    background-color: red;
+
+    border-top: 1px solid #111;
+}
+.unknown02-v-cover .u004 {
+    position: absolute;
+
+    top: 0px;
+    bottom: 29px;
+    left: 0px;
+    width: 29px;
+
+    background-color: red;
+
+    border-top: 1px solid #111;
+    border-left: 1px solid #111;
+
+    border-top-left-radius: 30px;
+}
+.unknown02-v-cover .u005 {
+    position: absolute;
+
+    top: 30px;
+    bottom: 0px;
+    left: 0px;
+    width: 18px;
+
+    background-color: red;
+
+    border-right: 1px solid #111;
+    border-left: 1px solid #111;
+    border-bottom: 1px solid #111;
+
+    border-bottom-left-radius: 9px;
+    border-bottom-right-radius: 9px;
+}
+.unknown02-v-cover .u006 {
+    position: absolute;
+
+    top: 30px;
+    bottom: 0px;
+    right: 60px;
+    width: 19px;
+
+    background-color: red;
+    border-bottom-left-radius: 9px;
+    border-left: 1px solid #111;
+    border-bottom: 1px solid #111;
+}
+.unknown02-v-cover .u007 {
+    position: absolute;
+
+    top: 19px;
+    left: 19px;
+    width: 20px;
+    height: 30px;
+
+    border-left: 1px solid #111;
+    border-top: 1px solid #111;
+    border-right: 1px solid #111;
+
+    background-color:  #333;
+
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+.unknown02-v-cover .u007.swMid {
+    background-image: url(../img/swMid.png);
+    background-repeat: no-repeat;
+    background-position: center -6px;
+
+    background-color: #333;
+}
+.unknown02-v-cover .u008 {
+    position: absolute;
+
+    top: 5px;
+    left: 30px;
+    right: 30px;
+    height: 8px;
+
+    background-color: red;
+    border: 1px solid #111;
+
+    border-radius: 4px;
+    box-shadow: 0 0 10px #610404;
+}
+.unknown02-v-base .sw {
+    position: absolute;
+
+    top: 5px;
+    left: 5px;
+    height: 50px;
+    width: 50px;
+
+    border-radius: 50px;
+    background-color: #333;
+
+    box-shadow: 0 0 5px #000;
+}
+.unknown02-v-base .sw .swToLeft {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    right: 50%;
+    bottom: 0px;
+}
+.unknown02-v-base .sw .swToRight {
+    position: absolute;
+    top: 0px;
+    left: 50%;
+    right: 0px;
+    bottom: 0px;
+}
+
+
+.unknownObj001{
+    background-color: #660000;
+    border: 1px solid #111;
+    box-shadow: 0 0 10px #111;
+}
+
+.caverUnknownObj001{
+    background: linear-gradient(180deg, #ff8080, #ff0000, #ff8080);
+    border: 1px solid #111;
+}
+.caverUnknownObj001 .hhhh{
+    background: linear-gradient(180deg, #ff8080, #ff0000, #ff8080);
+    border: 1px solid #610404;
+    box-shadow: 0 0 10px #610404;
+    border-radius: 5px;
+}
+.caverUnknownObj001.h{
+    transform-origin: 110px 50px;
+}
+.caverUnknownObj001.v{
+    transform-origin:  50px 20px;
+}
+
+.unknownObj001.h,
+.caverUnknownObj001.h{
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.unknownObj001.v,
+.caverUnknownObj001.v{
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+
+.unknownObj002{
+    /*box-shadow: 0 0 10px #111;*/
+}
+.unknownObj002 .ts2{
+    box-shadow: 0 0 10px #111;
+
+    border-radius: 50%;;
+} 
+
+.unknownObj002 .caver1.h,
+.unknownObj002.h{
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.unknownObj002 .caver1.v,
+.unknownObj002.v{
+
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+
+}
+
+.unknownObj002 .caver1.h,
+.unknownObj002 .caver1.v,
+.unknownObj002 .caver2.h,
+.unknownObj002 .caver2.v{
+    
+    background: #ff0000;
+    border: 1px solid #111;
+    
+
+}
+
+.unknownObj002 .caver2.h{
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.unknownObj002 .caver2.v{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.unknownObj002 .caver3.h,
+.unknownObj002 .caver3.v{
+    background: linear-gradient(180deg, #aaa, #ccc, #aaa);
+    border: 1px solid #666;
+    border-radius: 5px;
+}
+
+
+.unknownObj002 .caver1.h.open{
+    width: 20px !important;
+    left: 99px !important;
+
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.unknownObj002 .caver1.v.open{
+
+    left: 1px !important;
+    height: 20px !important;
+
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+
+    
+}
